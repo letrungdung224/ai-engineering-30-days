@@ -1,0 +1,2761 @@
+{
+  "phases": 20,
+  "lessons": 523,
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 48,
+      "sha256": "92ba6402dbc67fe840463587496388f391e35784d31f355aad32c1e86ef2baf2"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "bytes": 249,
+      "sha256": "c75a0a6d9e1a48a5fa99115b97b78dfc5f07b7d308badd8716245eccf94ed82b"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1070,
+      "sha256": "13c97d2d439cf36f4aead32bf7596e013d85cb03e5f3ad6d138a967c3219c2a0"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1970,
+      "sha256": "594103c8cabff63d184dde94b1e9900ee0a674db0817caa79b2bb93d6df03bc9"
+    },
+    {
+      "path": "ROADMAP-30-NGAY.md",
+      "bytes": 3484,
+      "sha256": "0648d8ebd2735662327eca16fb90088b2b3df97aee6a974391550a6c3e4cc11b"
+    },
+    {
+      "path": "docs/DANH-MUC-523-BAI.md",
+      "bytes": 81100,
+      "sha256": "a70260c44a3060860ceeee5849714679a4bba78cd0868028153097c5dc10e122"
+    },
+    {
+      "path": "docs/HUONG-DAN-UP-GITHUB.md",
+      "bytes": 1354,
+      "sha256": "18047a612d7f4f04a8c3087897d1805f6ea9c55eab03c2db4876c710d82b6f95"
+    },
+    {
+      "path": "phases/00-cai-dat-cong-cu/README.md",
+      "bytes": 776,
+      "sha256": "9a6ca2916badd4423a918e3054040603a3052ced2365f4ca6c922aa4162b302d"
+    },
+    {
+      "path": "phases/00-cai-dat-cong-cu/bai-001.md",
+      "bytes": 1902,
+      "sha256": "9e0af83509f27915ff1c88ee83d6a516ff3a45c0f287cabb10401e3d32f4cfb5"
+    },
+    {
+      "path": "phases/00-cai-dat-cong-cu/bai-002.md",
+      "bytes": 1881,
+      "sha256": "4062e7047fedf67a5b1e946851949508deef6b2765041491c7614fd5f2864ac2"
+    },
+    {
+      "path": "phases/00-cai-dat-cong-cu/bai-003.md",
+      "bytes": 1899,
+      "sha256": "be3e31ff6a7497711eebe57d5df42339cb34305267081cf6584193c73a24f6cd"
+    },
+    {
+      "path": "phases/00-cai-dat-cong-cu/bai-004.md",
+      "bytes": 1962,
+      "sha256": "ad0405ffb32a69e0e80f497ffe76e3a5a6b487e3f294559be2024e7e4d713d63"
+    },
+    {
+      "path": "phases/00-cai-dat-cong-cu/bai-005.md",
+      "bytes": 1884,
+      "sha256": "064c8f399172a06de2eee70995efefdc00af85708b91c54cbdcfb0f4f7065c1c"
+    },
+    {
+      "path": "phases/00-cai-dat-cong-cu/bai-006.md",
+      "bytes": 1917,
+      "sha256": "6344cfce64e2b35a612dea8f7a773c76f7244ef92dabacc0389bfe8f3ef7946c"
+    },
+    {
+      "path": "phases/00-cai-dat-cong-cu/bai-007.md",
+      "bytes": 1953,
+      "sha256": "93d072e523179e5000224954de520ee3eb5cdf9d2e1123e8f5f38f603b516247"
+    },
+    {
+      "path": "phases/00-cai-dat-cong-cu/bai-008.md",
+      "bytes": 1881,
+      "sha256": "73bf55674d9a98deb1434a0bda2970da8cd097b2e115a8ae0c9c7cff0efcd85f"
+    },
+    {
+      "path": "phases/00-cai-dat-cong-cu/bai-009.md",
+      "bytes": 1899,
+      "sha256": "fb177ea4847ecb63a55cbf87da07440a4cc4a87d03e9fb3afd5b6d6bc0ad7dd7"
+    },
+    {
+      "path": "phases/00-cai-dat-cong-cu/bai-010.md",
+      "bytes": 1887,
+      "sha256": "7bd4ce00299f8e725180b3ba45025a525626ef50941b6165e5b8e6f55a747c7b"
+    },
+    {
+      "path": "phases/00-cai-dat-cong-cu/bai-011.md",
+      "bytes": 1899,
+      "sha256": "90e74458698f99feb1ede0825fd2b1e93811e323d17eb9b185770940da154eae"
+    },
+    {
+      "path": "phases/00-cai-dat-cong-cu/bai-012.md",
+      "bytes": 1914,
+      "sha256": "937aabf5b217db140126ea88391520c1d77d0c27b2d94ded3ece9929cc7f4342"
+    },
+    {
+      "path": "phases/01-toan-toi-thieu/README.md",
+      "bytes": 1008,
+      "sha256": "296ea2672acd8797c9465d21d099fadc4391bf687a27ab80fa85bfa52e28d752"
+    },
+    {
+      "path": "phases/01-toan-toi-thieu/bai-013.md",
+      "bytes": 1938,
+      "sha256": "178d77cb069abb5f66214e8c0c26ff678a93d5cbe637795a3408ad50d89fac12"
+    },
+    {
+      "path": "phases/01-toan-toi-thieu/bai-014.md",
+      "bytes": 1938,
+      "sha256": "6ed53375040c0f05277be24ffa442dd56aaf74332ff710942f6412d06908fa44"
+    },
+    {
+      "path": "phases/01-toan-toi-thieu/bai-015.md",
+      "bytes": 1935,
+      "sha256": "60f8cbced800f36fcfd24de15e8b27bef6e17c7bf50598a8e878086e84c05b64"
+    },
+    {
+      "path": "phases/01-toan-toi-thieu/bai-016.md",
+      "bytes": 1935,
+      "sha256": "9e87301ed93ac376ad62893d9f88b00b1cb7030b6e9667fa07003564cee72e41"
+    },
+    {
+      "path": "phases/01-toan-toi-thieu/bai-017.md",
+      "bytes": 1935,
+      "sha256": "9fadad60fa6f4a6ee77d529815bb2b77b928a1c538d3d61abb7f49602bdc37ab"
+    },
+    {
+      "path": "phases/01-toan-toi-thieu/bai-018.md",
+      "bytes": 1911,
+      "sha256": "246fdae137e35f44f3ed53617ebded22c0e9f5767db7d001e350c3886258157f"
+    },
+    {
+      "path": "phases/01-toan-toi-thieu/bai-019.md",
+      "bytes": 1908,
+      "sha256": "0b89c79ecca5d423747099dee999921a39e76b5e2b8cdd9648ecf23edc6eb987"
+    },
+    {
+      "path": "phases/01-toan-toi-thieu/bai-020.md",
+      "bytes": 1935,
+      "sha256": "e2591c3fc8455303ce26880bd6b4b2d6fba1810f4357a8a32a3fd07d663fa551"
+    },
+    {
+      "path": "phases/01-toan-toi-thieu/bai-021.md",
+      "bytes": 1947,
+      "sha256": "b57415052d69036b6e4c124d0c5f68ff855e720702654bcd05c3add9cd2c2e76"
+    },
+    {
+      "path": "phases/01-toan-toi-thieu/bai-022.md",
+      "bytes": 1929,
+      "sha256": "c3f1f33798033ee64a55873d37a45b788571e99674536a5bc0f80422e7b3707a"
+    },
+    {
+      "path": "phases/01-toan-toi-thieu/bai-023.md",
+      "bytes": 1923,
+      "sha256": "e6984b1492ab58d40a90a0aad241d9fd97a7241b59755bc7b7f9dc18989ff90e"
+    },
+    {
+      "path": "phases/01-toan-toi-thieu/bai-024.md",
+      "bytes": 1941,
+      "sha256": "07c9c1531ae1593ddffb173b4fdcf58f533380ae545c8bf80756308541c42fb1"
+    },
+    {
+      "path": "phases/01-toan-toi-thieu/bai-025.md",
+      "bytes": 1980,
+      "sha256": "55d66df9d63b8233b970ccdf05bf167ef922fba5b4893bc8bedf80e1dfab3be7"
+    },
+    {
+      "path": "phases/01-toan-toi-thieu/bai-026.md",
+      "bytes": 1929,
+      "sha256": "60da481624b8b16f3250abbd630f677b8ad3db2ce14b4a4237bf790fc4dfa615"
+    },
+    {
+      "path": "phases/01-toan-toi-thieu/bai-027.md",
+      "bytes": 1914,
+      "sha256": "6bd91780370c5dfa71230c607aab51c21ef240f4cd02be6f8eebdeb826cf9673"
+    },
+    {
+      "path": "phases/01-toan-toi-thieu/bai-028.md",
+      "bytes": 1950,
+      "sha256": "f382970cf21ba74e0ffed2c5776c645ea4b0f3de12d850ffedeaaa7991dca244"
+    },
+    {
+      "path": "phases/02-hoc-may-nen-tang/README.md",
+      "bytes": 1122,
+      "sha256": "029fcaf92da62bcc174a42cc54052034a6b3c6aa6368f3d56b708ebc2fccdcc2"
+    },
+    {
+      "path": "phases/02-hoc-may-nen-tang/bai-029.md",
+      "bytes": 1899,
+      "sha256": "fc5c270331a2cb36a9064064fae33967142c0622451fc2e77e51cc0230f5d94f"
+    },
+    {
+      "path": "phases/02-hoc-may-nen-tang/bai-030.md",
+      "bytes": 1899,
+      "sha256": "b08ee1ca5bc7175875bb33cf948c37e963752f5d45f30350f81b7ca88c1ccca0"
+    },
+    {
+      "path": "phases/02-hoc-may-nen-tang/bai-031.md",
+      "bytes": 1905,
+      "sha256": "0b1ff99ebe19f6d6b582305e87a68ecaf02742a0517b15a863a53ea53579b9ca"
+    },
+    {
+      "path": "phases/02-hoc-may-nen-tang/bai-032.md",
+      "bytes": 1899,
+      "sha256": "0d6d608765535abc7d0a01eafbd511d6145968ff1ea501f842aefbf72a91b4bc"
+    },
+    {
+      "path": "phases/02-hoc-may-nen-tang/bai-033.md",
+      "bytes": 1896,
+      "sha256": "898991b166e3c23a00f19ebb777cbf0130d01ae96013b0620fd30bdcfd290630"
+    },
+    {
+      "path": "phases/02-hoc-may-nen-tang/bai-034.md",
+      "bytes": 1896,
+      "sha256": "c77a7a72587f69fac9ac1b4e9fc199f115150f77282f924517046223aa0458bd"
+    },
+    {
+      "path": "phases/02-hoc-may-nen-tang/bai-035.md",
+      "bytes": 1857,
+      "sha256": "ade8773d01adf5d55ec1bb328608f109e82315a3d788bb474c19b4d51e61b967"
+    },
+    {
+      "path": "phases/02-hoc-may-nen-tang/bai-036.md",
+      "bytes": 1878,
+      "sha256": "f39a319742016b48534682c63fd6493313c1fccbae12565cbb372343ccd19f77"
+    },
+    {
+      "path": "phases/02-hoc-may-nen-tang/bai-037.md",
+      "bytes": 1869,
+      "sha256": "6c15325b639947e9b321dab8cd411579cee535eada6873b180f6c12387eb5ebe"
+    },
+    {
+      "path": "phases/02-hoc-may-nen-tang/bai-038.md",
+      "bytes": 1881,
+      "sha256": "607e655120f1c41f32160af877f36159d26a869d4b6dada764b72d0425129a51"
+    },
+    {
+      "path": "phases/02-hoc-may-nen-tang/bai-039.md",
+      "bytes": 1911,
+      "sha256": "109bc17e19a607ffb97ead251fc8f6be85e6fe05225dae64794339052614eaed"
+    },
+    {
+      "path": "phases/02-hoc-may-nen-tang/bai-040.md",
+      "bytes": 1923,
+      "sha256": "a4af58ead28806f55b492d115bfb1e9dedd85335f627b0ee94d67eea08c37bf5"
+    },
+    {
+      "path": "phases/02-hoc-may-nen-tang/bai-041.md",
+      "bytes": 1920,
+      "sha256": "2a560bbea19d3717ccc01c9d1c14920d05e97e012583aa14837494de932de3aa"
+    },
+    {
+      "path": "phases/02-hoc-may-nen-tang/bai-042.md",
+      "bytes": 1902,
+      "sha256": "0665cd9ccd597a6ca6493ad5c575c003cd5d4469821a8357a1fadf941741cdca"
+    },
+    {
+      "path": "phases/02-hoc-may-nen-tang/bai-043.md",
+      "bytes": 1896,
+      "sha256": "b55fa24d6a5b4fdf56bbae10f7cf54c1df0dae2c530866cca25fc03109168f4c"
+    },
+    {
+      "path": "phases/02-hoc-may-nen-tang/bai-044.md",
+      "bytes": 1881,
+      "sha256": "eee03bc1338642b18f1b6d6758de1e2199413587d59875e16e34299e391a9fdc"
+    },
+    {
+      "path": "phases/02-hoc-may-nen-tang/bai-045.md",
+      "bytes": 1917,
+      "sha256": "59a36dae57d41305552a70e5e6faef3d43db4e54ab94e8a889eb24c3cde5d755"
+    },
+    {
+      "path": "phases/02-hoc-may-nen-tang/bai-046.md",
+      "bytes": 1890,
+      "sha256": "906c2fa39ff51689ada081e614e996e6bc5b80583d6f92446eccecf408280c47"
+    },
+    {
+      "path": "phases/02-hoc-may-nen-tang/bai-047.md",
+      "bytes": 1905,
+      "sha256": "156dc49bacf8da5097e54cbdb78a4aa5c8cf958e4e0130969ae45640e4d66f4f"
+    },
+    {
+      "path": "phases/02-hoc-may-nen-tang/bai-048.md",
+      "bytes": 1911,
+      "sha256": "6933b6100d151c415725f55fcd5bc1a5a4ed19c4389a6ffc9629d7bcb150d03d"
+    },
+    {
+      "path": "phases/03-hoc-sau-nen-tang/README.md",
+      "bytes": 1087,
+      "sha256": "d2907a59939ec5f95bfdb985d363e1edfb5623d80777295a954834043b95da2a"
+    },
+    {
+      "path": "phases/03-hoc-sau-nen-tang/bai-049.md",
+      "bytes": 1893,
+      "sha256": "abc7b3fd4f6cf9bc0f551f64b9c7959719bb2ceb17a2986cc0d34579f0852c5f"
+    },
+    {
+      "path": "phases/03-hoc-sau-nen-tang/bai-050.md",
+      "bytes": 1887,
+      "sha256": "93e06e96586f9f0d84669d0bb25671f4dd1658dfce683b6b3d04a89b789965df"
+    },
+    {
+      "path": "phases/03-hoc-sau-nen-tang/bai-051.md",
+      "bytes": 1890,
+      "sha256": "7f6709442ef7e79e6bf74567bce5e305386d4bc8b94f27895363a879b5c2e08f"
+    },
+    {
+      "path": "phases/03-hoc-sau-nen-tang/bai-052.md",
+      "bytes": 1899,
+      "sha256": "52dff947b723779f38ce29b1592ddc53de2346eeaa6c24683024303d5fcea4f1"
+    },
+    {
+      "path": "phases/03-hoc-sau-nen-tang/bai-053.md",
+      "bytes": 1863,
+      "sha256": "54f82dd8c06dff88f853ac4dc5a349469c7d6f9e7e6ff673499a5e05f2ab55c3"
+    },
+    {
+      "path": "phases/03-hoc-sau-nen-tang/bai-054.md",
+      "bytes": 1881,
+      "sha256": "fb7cf85c449e35bc1232cb4de1c26173176ca1e173f2af6c915a3129ec0a0ce1"
+    },
+    {
+      "path": "phases/03-hoc-sau-nen-tang/bai-055.md",
+      "bytes": 1890,
+      "sha256": "ae418eff3d1d729fe511a3eb95ca0f299193d4b7fbdc002c2c358893308607dc"
+    },
+    {
+      "path": "phases/03-hoc-sau-nen-tang/bai-056.md",
+      "bytes": 1857,
+      "sha256": "857a3fca9ee7170121232694e1f44a2ac3d0c25f9f741b352c6f76c87a83eecb"
+    },
+    {
+      "path": "phases/03-hoc-sau-nen-tang/bai-057.md",
+      "bytes": 1866,
+      "sha256": "5f8b799ef3d5d81fe40d6b21c232eaf64f6220d20f754cbd12070c8709aa1b0b"
+    },
+    {
+      "path": "phases/03-hoc-sau-nen-tang/bai-058.md",
+      "bytes": 1884,
+      "sha256": "9752bd7667748556044c8e235ec67f86b73b1f6b5609dd6de400c5a063ff03b9"
+    },
+    {
+      "path": "phases/03-hoc-sau-nen-tang/bai-059.md",
+      "bytes": 1896,
+      "sha256": "ed2d067a3820765a01a076ad37630e76c5dc5ebca2e6556d6d46602c78422d4b"
+    },
+    {
+      "path": "phases/03-hoc-sau-nen-tang/bai-060.md",
+      "bytes": 1902,
+      "sha256": "fd91b6476d02026fd47654c517b07807e9b993dfa8190c66a0692900636ed0bb"
+    },
+    {
+      "path": "phases/03-hoc-sau-nen-tang/bai-061.md",
+      "bytes": 1905,
+      "sha256": "cd7a8c96ed740942e344cd3b878bfffa97b90a9a048dd76d6467a6a0a2798d23"
+    },
+    {
+      "path": "phases/03-hoc-sau-nen-tang/bai-062.md",
+      "bytes": 1908,
+      "sha256": "95cfe27ee9df3ff557da0a44e9722a781df3a3b5d5be22071606a7b0c6875a16"
+    },
+    {
+      "path": "phases/03-hoc-sau-nen-tang/bai-063.md",
+      "bytes": 1908,
+      "sha256": "f1d27dcf5a821fc5655e1b7bcbd3eb1f6cd5ed1122e6a4af1f80602b3be1e33f"
+    },
+    {
+      "path": "phases/03-hoc-sau-nen-tang/bai-064.md",
+      "bytes": 1905,
+      "sha256": "3571ef8b50767bcbeeca0571f3716c167c6e83341255b8eb9cb77e48064302d8"
+    },
+    {
+      "path": "phases/03-hoc-sau-nen-tang/bai-065.md",
+      "bytes": 1887,
+      "sha256": "5307bec132e47a371fc40064f674613cda0dbddfe9106789a3bf034370f3c72f"
+    },
+    {
+      "path": "phases/03-hoc-sau-nen-tang/bai-066.md",
+      "bytes": 1902,
+      "sha256": "0dc3210f8b2311054da066276d1b36193deead732f889fb91ecc595dcca58f7d"
+    },
+    {
+      "path": "phases/03-hoc-sau-nen-tang/bai-067.md",
+      "bytes": 1944,
+      "sha256": "71695274c6fa6c6e8a9355267eca40bb25d4e6d8068f8ebc57f2f2afad8c1c43"
+    },
+    {
+      "path": "phases/03-hoc-sau-nen-tang/bai-068.md",
+      "bytes": 1911,
+      "sha256": "05678c5ed4d18d1996e28408e417de494f0673ed36f675f482aeea5eeed1bfe3"
+    },
+    {
+      "path": "phases/04-thi-giac-may-tinh/README.md",
+      "bytes": 1101,
+      "sha256": "9ee60ad0ddc6a6b7d5fb296d9402cdeea32e4c9a634cc75249db29a0b08f86a6"
+    },
+    {
+      "path": "phases/04-thi-giac-may-tinh/bai-069.md",
+      "bytes": 1908,
+      "sha256": "47ef6bc3d5a8501a34074370b2d053514cbdad4b045b50870be99c8fddbde490"
+    },
+    {
+      "path": "phases/04-thi-giac-may-tinh/bai-070.md",
+      "bytes": 1944,
+      "sha256": "c5c513f77437b71f3bfa23175419b3612c7271b7cd26067b1bca459a6026144f"
+    },
+    {
+      "path": "phases/04-thi-giac-may-tinh/bai-071.md",
+      "bytes": 1902,
+      "sha256": "b7663920c9abb1e883ec60409d80aea3f3e1b6789bb7949d839f032358e6c738"
+    },
+    {
+      "path": "phases/04-thi-giac-may-tinh/bai-072.md",
+      "bytes": 1920,
+      "sha256": "a291225cbae131f3f10743c6d3905ff5ea4c75533fa4b14e896154b454db9db5"
+    },
+    {
+      "path": "phases/04-thi-giac-may-tinh/bai-073.md",
+      "bytes": 1899,
+      "sha256": "205ee17a04d350c688d40939dfe0c198a2fe52354e38e8c1c0f6741b5b70a200"
+    },
+    {
+      "path": "phases/04-thi-giac-may-tinh/bai-074.md",
+      "bytes": 1983,
+      "sha256": "46fab8121ba6de5a53d4d12f89cb2398191b951fb41fbe2101d181d9b2169b95"
+    },
+    {
+      "path": "phases/04-thi-giac-may-tinh/bai-075.md",
+      "bytes": 1902,
+      "sha256": "c9f03a966a82b5210798e822c3401d3efbba9782aefc2bc5edab8cb52ba6415c"
+    },
+    {
+      "path": "phases/04-thi-giac-may-tinh/bai-076.md",
+      "bytes": 1890,
+      "sha256": "e0b255018d2cc033730bf5904942668e075f0ac061ce99ece0324eb3c70b4c15"
+    },
+    {
+      "path": "phases/04-thi-giac-may-tinh/bai-077.md",
+      "bytes": 1911,
+      "sha256": "e0187687b06f5d05196da3e2569f17408b4e29bbaa8dd413a2bd4f1a9ad44b31"
+    },
+    {
+      "path": "phases/04-thi-giac-may-tinh/bai-078.md",
+      "bytes": 1977,
+      "sha256": "2817f5fc6e52cf6d4fd99a43ab4db737067b6076de47a545f7ead35f0ae2144b"
+    },
+    {
+      "path": "phases/04-thi-giac-may-tinh/bai-079.md",
+      "bytes": 1929,
+      "sha256": "7745fc3e66ae4ff7b563cc5b7b158794ed18a6d08e474d5c2b7629e4fff6a318"
+    },
+    {
+      "path": "phases/04-thi-giac-may-tinh/bai-080.md",
+      "bytes": 1932,
+      "sha256": "89b7a52ce0a4cc940043130c3662a4d01e19aa3d7f868368c321a6e7da3d3429"
+    },
+    {
+      "path": "phases/04-thi-giac-may-tinh/bai-081.md",
+      "bytes": 1947,
+      "sha256": "2fd9f5536ededbacbea1011222cfe6dc2db40f5c135f77f883dede592c64206f"
+    },
+    {
+      "path": "phases/04-thi-giac-may-tinh/bai-082.md",
+      "bytes": 1941,
+      "sha256": "1a4a7a025e25d6ff8a01cadc31c58394efc1f6a31dac3e981d092e9777d5f541"
+    },
+    {
+      "path": "phases/04-thi-giac-may-tinh/bai-083.md",
+      "bytes": 1902,
+      "sha256": "a3a295f33c9c16ef482b6ec7b0864b5099354221d8b4d9b7a2cbdc95c165e46f"
+    },
+    {
+      "path": "phases/04-thi-giac-may-tinh/bai-084.md",
+      "bytes": 1920,
+      "sha256": "da5b0dfb8d88f98403bd205d5792802ecd422438f9c97d75c334cd86102269eb"
+    },
+    {
+      "path": "phases/04-thi-giac-may-tinh/bai-085.md",
+      "bytes": 1914,
+      "sha256": "08ec7506a36b3ff174a1ac6368e9dc1f46d4888e5d28053e29b9677cebf49aec"
+    },
+    {
+      "path": "phases/04-thi-giac-may-tinh/bai-086.md",
+      "bytes": 1914,
+      "sha256": "d04d102c606266c3acba0b23e003667b835573cb877385ba29c9eb3cbfc4d45e"
+    },
+    {
+      "path": "phases/05-xu-ly-ngon-ngu/README.md",
+      "bytes": 1110,
+      "sha256": "1ed1020c3f66efcb9583fb8ff11e5d3e9ce096c9ed2b757354323e63da48c143"
+    },
+    {
+      "path": "phases/05-xu-ly-ngon-ngu/bai-087.md",
+      "bytes": 1956,
+      "sha256": "41c2c5d458e9674b7af3f34a8c58d07d2fb40310eede9febd78e2b7d542468cc"
+    },
+    {
+      "path": "phases/05-xu-ly-ngon-ngu/bai-088.md",
+      "bytes": 1902,
+      "sha256": "7a7d65e2c8da0ccda44c2546e4e39b492aca6332812ab35885272ba420cd265e"
+    },
+    {
+      "path": "phases/05-xu-ly-ngon-ngu/bai-089.md",
+      "bytes": 1881,
+      "sha256": "dde495ff451fde8ff5b3de154bbfba49bc5e6b3d866328a8c8df3fa9a0c66c67"
+    },
+    {
+      "path": "phases/05-xu-ly-ngon-ngu/bai-090.md",
+      "bytes": 1863,
+      "sha256": "31c532f24126e862afda39462f6ef1747f0a25752a00404671d3831ced199ffa"
+    },
+    {
+      "path": "phases/05-xu-ly-ngon-ngu/bai-091.md",
+      "bytes": 1905,
+      "sha256": "b0fdf61651fa69f1c70379b62622d8999418ac41a9c24117fb0a6b997a058cd0"
+    },
+    {
+      "path": "phases/05-xu-ly-ngon-ngu/bai-092.md",
+      "bytes": 1914,
+      "sha256": "48ad17ca206f8d6f268c0c0794205822010860d2b4327783ba3229a72d1ec1b5"
+    },
+    {
+      "path": "phases/05-xu-ly-ngon-ngu/bai-093.md",
+      "bytes": 1911,
+      "sha256": "c2a5027ed138de585245ad5666b5fe7390affe8df890719fe620de5d6bd90a1e"
+    },
+    {
+      "path": "phases/05-xu-ly-ngon-ngu/bai-094.md",
+      "bytes": 1923,
+      "sha256": "cb6cec5f384675b08616e7448c93d1615d928c7a061cbc7c8df184c9348e77fd"
+    },
+    {
+      "path": "phases/05-xu-ly-ngon-ngu/bai-095.md",
+      "bytes": 1908,
+      "sha256": "eb5cce3734b8bfa18bb56367ee41b0af2c2963b949c381d13c4d860d6a65f14f"
+    },
+    {
+      "path": "phases/05-xu-ly-ngon-ngu/bai-096.md",
+      "bytes": 1878,
+      "sha256": "6a8d95cc9d1a3f8f073395265bd73677037e56b885446127c5d2aea839028ad1"
+    },
+    {
+      "path": "phases/05-xu-ly-ngon-ngu/bai-097.md",
+      "bytes": 1917,
+      "sha256": "cd622b9decaf3980cf05625041a7fd4fbb97e3b3d8e115c8e595e625bc00c104"
+    },
+    {
+      "path": "phases/05-xu-ly-ngon-ngu/bai-098.md",
+      "bytes": 1917,
+      "sha256": "d2954a32aa2528118162ce542491c77ad44d7cd67c139446933c51819dc5f7e9"
+    },
+    {
+      "path": "phases/05-xu-ly-ngon-ngu/bai-099.md",
+      "bytes": 1890,
+      "sha256": "321415179e9517379a5b0d49aede9bf2c96e03d216bd4a0c1efb1d335b1a8ab4"
+    },
+    {
+      "path": "phases/05-xu-ly-ngon-ngu/bai-100.md",
+      "bytes": 1923,
+      "sha256": "39c13d75902d5a3e054cdf12f98be7546f410f1dc35b185b2e731ebc12d71ace"
+    },
+    {
+      "path": "phases/05-xu-ly-ngon-ngu/bai-101.md",
+      "bytes": 1899,
+      "sha256": "acb8167104fa2c88c2ce2459a027a4e244f0c3a43c3cb83c70733b3771a1cdba"
+    },
+    {
+      "path": "phases/05-xu-ly-ngon-ngu/bai-102.md",
+      "bytes": 1917,
+      "sha256": "c015c742958433050801e168912c111dab062c6b9ee5410c93a02a1bafa73541"
+    },
+    {
+      "path": "phases/05-xu-ly-ngon-ngu/bai-103.md",
+      "bytes": 1887,
+      "sha256": "30c9190125afb82e1d2068444ce2fac18119ac79a846054e8bf04cba72d99000"
+    },
+    {
+      "path": "phases/05-xu-ly-ngon-ngu/bai-104.md",
+      "bytes": 1896,
+      "sha256": "20545fa32c0a7a48c83b71ce53a82b02df0c099deca0278801a35c212244fbe6"
+    },
+    {
+      "path": "phases/05-xu-ly-ngon-ngu/bai-105.md",
+      "bytes": 1923,
+      "sha256": "f91336d1ce400a861844bca93fc1feba49491f8e7535f8af9bb4884e096237cd"
+    },
+    {
+      "path": "phases/05-xu-ly-ngon-ngu/bai-106.md",
+      "bytes": 1881,
+      "sha256": "6068dd2aacdccab5c08fe341c3df530bbe09984d3d2e1cf4ef47c033f09a2d07"
+    },
+    {
+      "path": "phases/06-am-thanh-giong-noi/README.md",
+      "bytes": 866,
+      "sha256": "91910949d576b045129d12c4dac469cf80660455a30fda1382d07aa437911570"
+    },
+    {
+      "path": "phases/06-am-thanh-giong-noi/bai-107.md",
+      "bytes": 1914,
+      "sha256": "1c53db4f50358b8a49b51401cea7901a4a3958fbb41e66c44d5ee530096c672a"
+    },
+    {
+      "path": "phases/06-am-thanh-giong-noi/bai-108.md",
+      "bytes": 1908,
+      "sha256": "c79b5decfd215c141e04b2188a9601f6f1d0282a4a93a971bba8cc3041555bff"
+    },
+    {
+      "path": "phases/06-am-thanh-giong-noi/bai-109.md",
+      "bytes": 1917,
+      "sha256": "64eb087f205d0aa2d734d5a1c3b2b8b9f7b4303f6c3d13f62661cec3e18a4f26"
+    },
+    {
+      "path": "phases/06-am-thanh-giong-noi/bai-110.md",
+      "bytes": 1914,
+      "sha256": "506caa8784f17f7edc07b3ccc3ee30967c4be9ef751d352fc566f0092ec9991f"
+    },
+    {
+      "path": "phases/06-am-thanh-giong-noi/bai-111.md",
+      "bytes": 1920,
+      "sha256": "ec3d6a49c9e334ba50da6e6192e202b1e080eedb7f38ea162d22bd01ecf3f7da"
+    },
+    {
+      "path": "phases/06-am-thanh-giong-noi/bai-112.md",
+      "bytes": 1932,
+      "sha256": "ac0ba7eced6a11a2ccee6f96154f14e732e10bcaad5aff74e924a19634538f3d"
+    },
+    {
+      "path": "phases/06-am-thanh-giong-noi/bai-113.md",
+      "bytes": 1878,
+      "sha256": "1efb7bff7e1acf26d3b7a4e77bc63ff41a889c0e2f24d70c6a954d3ca032c9ff"
+    },
+    {
+      "path": "phases/06-am-thanh-giong-noi/bai-114.md",
+      "bytes": 1905,
+      "sha256": "ea5ceb958486282a894210146172f016c274d5d9455c160d55403b8be1f26f96"
+    },
+    {
+      "path": "phases/06-am-thanh-giong-noi/bai-115.md",
+      "bytes": 1911,
+      "sha256": "7225d54da36532e81a9c2b1372a36df60dab6f486845a2b984a9946c2ba4df9c"
+    },
+    {
+      "path": "phases/06-am-thanh-giong-noi/bai-116.md",
+      "bytes": 1905,
+      "sha256": "1c2fa8e856899f7e7ae9deeef0bf5cde29eb4de32bba7b52b4951913e5e730d1"
+    },
+    {
+      "path": "phases/06-am-thanh-giong-noi/bai-117.md",
+      "bytes": 1902,
+      "sha256": "83a06708ad0563933ffdbe87716c0532b0a40e465c654ef0a6ab16df4673214e"
+    },
+    {
+      "path": "phases/06-am-thanh-giong-noi/bai-118.md",
+      "bytes": 1896,
+      "sha256": "42a32b6955651b0d883c6c7053fd6708e3c9e235473d1bf2071a55a62086142e"
+    },
+    {
+      "path": "phases/06-am-thanh-giong-noi/bai-119.md",
+      "bytes": 1932,
+      "sha256": "f79a7d2a0d3034735a5b0b4b82030a96ace7c04ae7f96759ffe273865a09b7bf"
+    },
+    {
+      "path": "phases/06-am-thanh-giong-noi/bai-120.md",
+      "bytes": 1902,
+      "sha256": "b7dbbb5b05d2199f5766cb0471e0d4dae644c1b4439354cbfbb7ccafae8d8490"
+    },
+    {
+      "path": "phases/07-transformer/README.md",
+      "bytes": 1183,
+      "sha256": "a01c3bde1c746953506f022f30bf8056130e8f321a84c9727f713b41e1ed247f"
+    },
+    {
+      "path": "phases/07-transformer/bai-121.md",
+      "bytes": 1910,
+      "sha256": "b831b3df71e7a51e99d378a9abada6b6e923e40f6c6eab1ceee45f4a8f67bc5c"
+    },
+    {
+      "path": "phases/07-transformer/bai-122.md",
+      "bytes": 1910,
+      "sha256": "4f44bd2c0eee53f7fc4ffc530b7e3f3ce7dca5f45538a2368e99387a078cc5a9"
+    },
+    {
+      "path": "phases/07-transformer/bai-123.md",
+      "bytes": 1907,
+      "sha256": "ac4efc94df3e63547e0fa6a4604713f193a569fce11bbbb49c978adc68c712cf"
+    },
+    {
+      "path": "phases/07-transformer/bai-124.md",
+      "bytes": 1907,
+      "sha256": "2dbb125576f418575893fc06d425f4af0119dc308c999330df4dead7e3bc37ed"
+    },
+    {
+      "path": "phases/07-transformer/bai-125.md",
+      "bytes": 1898,
+      "sha256": "6dfdb14f4f497dc5149f12f5f1f6d41f6a6429ab6b25ca23ae92782a2d859fbe"
+    },
+    {
+      "path": "phases/07-transformer/bai-126.md",
+      "bytes": 1895,
+      "sha256": "972168f4df2ee2b90a6f05909fd9edd78812f221233ff0f4aedf5088df19dbbc"
+    },
+    {
+      "path": "phases/07-transformer/bai-127.md",
+      "bytes": 1892,
+      "sha256": "d3394eb699a2bffd6d9a91854e63114f33d7a705c2d0be0f76eb39f9e5298269"
+    },
+    {
+      "path": "phases/07-transformer/bai-128.md",
+      "bytes": 1874,
+      "sha256": "1578d7939910fa351feb4e07fc572f8bc7c6505e4dcae91b569f44f5a5446d0e"
+    },
+    {
+      "path": "phases/07-transformer/bai-129.md",
+      "bytes": 1922,
+      "sha256": "3080f1b04fa9d17b064b0fcda42d1b371cb058c5d7c3e0b12868cebdd57fde67"
+    },
+    {
+      "path": "phases/07-transformer/bai-130.md",
+      "bytes": 1895,
+      "sha256": "adeb0a0d352a0064d24d55bb1409a7132d65c9fc0cbdc61e5084f8abd921dc86"
+    },
+    {
+      "path": "phases/07-transformer/bai-131.md",
+      "bytes": 1883,
+      "sha256": "15dd1013b620866263ee722f86ad79427cdbad2988ef1f96e4a66161292e1de4"
+    },
+    {
+      "path": "phases/07-transformer/bai-132.md",
+      "bytes": 1880,
+      "sha256": "8f2b512522aa52ce06e3219d582c9bdce6c8d7ba5a5f18ff9354fdfe3110ed4f"
+    },
+    {
+      "path": "phases/07-transformer/bai-133.md",
+      "bytes": 1943,
+      "sha256": "8db2e8b875db3bdfe2b062532627177dc4fa7380a30267d0d4d99c9b22f22f0d"
+    },
+    {
+      "path": "phases/07-transformer/bai-134.md",
+      "bytes": 1904,
+      "sha256": "637d1401735dd5b645a95c6d463f61b48902ba0453c107172f573af75c399a9e"
+    },
+    {
+      "path": "phases/07-transformer/bai-135.md",
+      "bytes": 1901,
+      "sha256": "ccbe9721bdc87f7981542b82f67e7614ec1d989d26838d48686b3017594660a0"
+    },
+    {
+      "path": "phases/07-transformer/bai-136.md",
+      "bytes": 1904,
+      "sha256": "46886160adf397afd3143953a486a7e8e307239233423bf8126068c70a8199a8"
+    },
+    {
+      "path": "phases/07-transformer/bai-137.md",
+      "bytes": 1904,
+      "sha256": "c1bee15365727a80a788a64080ad0fa318c9ac3a061deb5b898030bf0a76a0c5"
+    },
+    {
+      "path": "phases/07-transformer/bai-138.md",
+      "bytes": 1952,
+      "sha256": "8592b6c77e1e3677685a6add240bc475a80b6467caafb9dddd1f57f24c9458bd"
+    },
+    {
+      "path": "phases/07-transformer/bai-139.md",
+      "bytes": 1892,
+      "sha256": "9bb74b7234927957e4c576b56fa750a9903550d0b6ae994f953b2c4ee2cd74e9"
+    },
+    {
+      "path": "phases/07-transformer/bai-140.md",
+      "bytes": 1916,
+      "sha256": "4ad984b84eac589fe3fdf5e43feb1d0b313846667ee77556572e088eefb103e5"
+    },
+    {
+      "path": "phases/07-transformer/bai-141.md",
+      "bytes": 1898,
+      "sha256": "e9261bf6498bf802f4008ca60b6a4c3858b7c27192a89fb7f567afa8e45e0ecf"
+    },
+    {
+      "path": "phases/07-transformer/bai-142.md",
+      "bytes": 1925,
+      "sha256": "09af40a274697691be13e8d997099f6f0fbc0eccab11c41f73867cb076f28132"
+    },
+    {
+      "path": "phases/08-ai-tao-sinh/README.md",
+      "bytes": 1191,
+      "sha256": "143ec5d55780e79bf4d3380be791679dafc4232a3a7d266f67fae101ae43ea7b"
+    },
+    {
+      "path": "phases/08-ai-tao-sinh/bai-143.md",
+      "bytes": 1904,
+      "sha256": "3daa451460f429d0e173591bcc3c93727b42aed69f35f3f70ae665e71d010aa3"
+    },
+    {
+      "path": "phases/08-ai-tao-sinh/bai-144.md",
+      "bytes": 1892,
+      "sha256": "924b2114ff8badb3228885f1494e85c7ed827a0e93f42579f93516e602e07c28"
+    },
+    {
+      "path": "phases/08-ai-tao-sinh/bai-145.md",
+      "bytes": 1880,
+      "sha256": "1e958e9f9aee0d6cb55b15802a451d702b50095bfb54d4837d84c5e815d5f47a"
+    },
+    {
+      "path": "phases/08-ai-tao-sinh/bai-146.md",
+      "bytes": 1913,
+      "sha256": "24dec08e09b9f82003c2f045e87f0ddc7589eb0ca0738ba3e0b4928d88dd3e23"
+    },
+    {
+      "path": "phases/08-ai-tao-sinh/bai-147.md",
+      "bytes": 1880,
+      "sha256": "792b07cf3568cf8f4c11faf8d1ecb5da36b961c2e3692c568f515e49878c3fb8"
+    },
+    {
+      "path": "phases/08-ai-tao-sinh/bai-148.md",
+      "bytes": 1904,
+      "sha256": "e1156a9f3cfc4401ff2e63cbc4be45a741a3616ef45a320d8e23f9d69cc39a93"
+    },
+    {
+      "path": "phases/08-ai-tao-sinh/bai-149.md",
+      "bytes": 1898,
+      "sha256": "609f05a412e4152d4fe250e869bafbb71ea5260866958162ee955af6cd328ca7"
+    },
+    {
+      "path": "phases/08-ai-tao-sinh/bai-150.md",
+      "bytes": 1898,
+      "sha256": "a0cba5cad660e40168bc2d797d1cda8de30dbc4f334988e7f18679bd7afb0500"
+    },
+    {
+      "path": "phases/08-ai-tao-sinh/bai-151.md",
+      "bytes": 1931,
+      "sha256": "4be7c58131a21665383758d2f3a89682a305fef73f5269c6d3f1df80defef1b5"
+    },
+    {
+      "path": "phases/08-ai-tao-sinh/bai-152.md",
+      "bytes": 1901,
+      "sha256": "02c66775685bebb6c19581c108ceae845be51ad0ae961da322f354c1644cd3ea"
+    },
+    {
+      "path": "phases/08-ai-tao-sinh/bai-153.md",
+      "bytes": 1940,
+      "sha256": "eff999e2460f7d7d5ff64bc8c6f1f70ad3b654307ec3fb5bf30d3c8adc8172d2"
+    },
+    {
+      "path": "phases/08-ai-tao-sinh/bai-154.md",
+      "bytes": 1913,
+      "sha256": "bd6816491ad6f931e43009a862f671ec660e1015b872903b055404f757986595"
+    },
+    {
+      "path": "phases/08-ai-tao-sinh/bai-155.md",
+      "bytes": 1919,
+      "sha256": "4712cd4099708af9cd46fe9809cfad99682a53834cfbd51cbcf7f1723cc5c98e"
+    },
+    {
+      "path": "phases/08-ai-tao-sinh/bai-156.md",
+      "bytes": 1883,
+      "sha256": "7268778136e6b2ca2162e291c7d3c3020ba705f62f66a66d16db2c142d15d715"
+    },
+    {
+      "path": "phases/08-ai-tao-sinh/bai-157.md",
+      "bytes": 1883,
+      "sha256": "ab7b3cff2fef25f31185ee090c88e9e208931cfdf0007e006f2ab2bc4a5fc6ef"
+    },
+    {
+      "path": "phases/08-ai-tao-sinh/bai-158.md",
+      "bytes": 1898,
+      "sha256": "5107785e4f41d5397c592cdf4c21a1092835cd09eb3522069ba34e4c41b10e30"
+    },
+    {
+      "path": "phases/08-ai-tao-sinh/bai-159.md",
+      "bytes": 1889,
+      "sha256": "d5b2c41ba68b4f4f73b4ea9fe2f3de2f927ad8136ae0d5694ad360e9a1fb3fcc"
+    },
+    {
+      "path": "phases/08-ai-tao-sinh/bai-160.md",
+      "bytes": 1889,
+      "sha256": "58c49d8dc47787a5b6ae81deb9cf1a3f287a3c4dcef164801953e398b1ca57d7"
+    },
+    {
+      "path": "phases/08-ai-tao-sinh/bai-161.md",
+      "bytes": 1889,
+      "sha256": "ea121634f720cda6d61a711f911525adc74cd842aa894fb4bb4d69ff2425a325"
+    },
+    {
+      "path": "phases/08-ai-tao-sinh/bai-162.md",
+      "bytes": 1922,
+      "sha256": "f4484003d257182392cca4b2bc67543b1bb155575a87016679e74030bb123b89"
+    },
+    {
+      "path": "phases/09-llm-tu-dau/README.md",
+      "bytes": 1269,
+      "sha256": "09bbff84a9c48b18ea538c9f7475c7023179441d58392d8bf840e8546a50e1c3"
+    },
+    {
+      "path": "phases/09-llm-tu-dau/bai-163.md",
+      "bytes": 1903,
+      "sha256": "a38d4964d0f25778e02d917962acf25fa14aec176c67556b9e2d4ca7a928a209"
+    },
+    {
+      "path": "phases/09-llm-tu-dau/bai-164.md",
+      "bytes": 1903,
+      "sha256": "150a541cf601114b515adf4dbaae5dd46cd84088e18c783f041eceec344a2851"
+    },
+    {
+      "path": "phases/09-llm-tu-dau/bai-165.md",
+      "bytes": 1888,
+      "sha256": "4a06ea649f11944a669f8c9b028e5010e380f7f49fc5796de1d2624b978c655f"
+    },
+    {
+      "path": "phases/09-llm-tu-dau/bai-166.md",
+      "bytes": 1912,
+      "sha256": "10221cbfa39cad296852bd51813229aae69e5417a831c1fc1df8808c925e662d"
+    },
+    {
+      "path": "phases/09-llm-tu-dau/bai-167.md",
+      "bytes": 1930,
+      "sha256": "80ad42be8193e72dc9c65e7d072812b8c78e1b397748f577fe48ec354df82203"
+    },
+    {
+      "path": "phases/09-llm-tu-dau/bai-168.md",
+      "bytes": 1885,
+      "sha256": "a25d5acfb56390d6228ed7e63d5dd06b26278ddf7a6e0510a805ee89881c4a92"
+    },
+    {
+      "path": "phases/09-llm-tu-dau/bai-169.md",
+      "bytes": 1921,
+      "sha256": "2dad9ca961121db2ab8297cbd598541845309166bd0fbb2b8dd1362d4d737be2"
+    },
+    {
+      "path": "phases/09-llm-tu-dau/bai-170.md",
+      "bytes": 1966,
+      "sha256": "77f47f05b96e16b470bb44663a4039388157558588e25ec2bf63d3d3e3b2591e"
+    },
+    {
+      "path": "phases/09-llm-tu-dau/bai-171.md",
+      "bytes": 1891,
+      "sha256": "cdad65e8f13277d55ab7bd4ba7825d8c847d46ae7b37666ee4e9bb7e7678b788"
+    },
+    {
+      "path": "phases/09-llm-tu-dau/bai-172.md",
+      "bytes": 1912,
+      "sha256": "2aa9bd5a7bb6ff0d7622beffda44c1f54a4eb2bc4dd487b5db53f5f5445d1a0e"
+    },
+    {
+      "path": "phases/09-llm-tu-dau/bai-173.md",
+      "bytes": 1930,
+      "sha256": "09337900e75761cede2bc3712caa3af62f8577aa83449f74e058da8602ad33af"
+    },
+    {
+      "path": "phases/09-llm-tu-dau/bai-174.md",
+      "bytes": 1900,
+      "sha256": "076474a97751bfc58e97643ede3caf8c74c4b78be3c579465bfb2a30d0217722"
+    },
+    {
+      "path": "phases/09-llm-tu-dau/bai-175.md",
+      "bytes": 1903,
+      "sha256": "6c3f145fea0e7e718478714de8046cd70db1d76be95e51894def319ee368f782"
+    },
+    {
+      "path": "phases/09-llm-tu-dau/bai-176.md",
+      "bytes": 1909,
+      "sha256": "831d01b0917737c332fdc407f303d23115b5c831004fec739f07edd93d94fa5b"
+    },
+    {
+      "path": "phases/09-llm-tu-dau/bai-177.md",
+      "bytes": 1870,
+      "sha256": "e779ad1d3c0f57d315c0b5bfcd833c3538bef4c92dc1b176e662675d3233a3d6"
+    },
+    {
+      "path": "phases/09-llm-tu-dau/bai-178.md",
+      "bytes": 1924,
+      "sha256": "ca1f1d2f4abd5ae398f1bc67c2042336695ffb8ed29b6b91d15deb5fb545f683"
+    },
+    {
+      "path": "phases/09-llm-tu-dau/bai-179.md",
+      "bytes": 1894,
+      "sha256": "c23beb233542e04595eb85cd6d872c1a52d580ccddbb48b2c6c7acdbddd789ae"
+    },
+    {
+      "path": "phases/09-llm-tu-dau/bai-180.md",
+      "bytes": 1909,
+      "sha256": "9c1fe1d6c3174b000184d0124ed4c5e87b40e30ea3c4806db22d3b30e7a874b1"
+    },
+    {
+      "path": "phases/09-llm-tu-dau/bai-181.md",
+      "bytes": 1942,
+      "sha256": "972853567c5f5bc80ad3cd79d52b865a9ae9f5030036ec1596e74f117cfb5873"
+    },
+    {
+      "path": "phases/09-llm-tu-dau/bai-182.md",
+      "bytes": 1894,
+      "sha256": "1c5f879274f629976f5ec252b45113e2813dd8139a42e646499deb8576d5dc64"
+    },
+    {
+      "path": "phases/09-llm-tu-dau/bai-183.md",
+      "bytes": 1894,
+      "sha256": "1b68e10f91765d66f57904c249d72be30bce6196999b63cd27aa4e384587b25c"
+    },
+    {
+      "path": "phases/09-llm-tu-dau/bai-184.md",
+      "bytes": 1894,
+      "sha256": "3a2a4735b37ae7dedfafd7de69dcca215333cedf3c58210ef853803015fb615d"
+    },
+    {
+      "path": "phases/10-tinh-chinh-llm/README.md",
+      "bytes": 1048,
+      "sha256": "363c7c88d0e3c34433ed4201e1dfeff79a19c3d4f98a52ad6834d304fc140d93"
+    },
+    {
+      "path": "phases/10-tinh-chinh-llm/bai-185.md",
+      "bytes": 1918,
+      "sha256": "65f6cd3aab07e0c1a2397605b2815ea97222b9435a3a6e44eec2f8fc31a42ec4"
+    },
+    {
+      "path": "phases/10-tinh-chinh-llm/bai-186.md",
+      "bytes": 1915,
+      "sha256": "7929b6319499a190a262bffacae90b6d1f9f77819829d04e981a7837d094f7c5"
+    },
+    {
+      "path": "phases/10-tinh-chinh-llm/bai-187.md",
+      "bytes": 1930,
+      "sha256": "96b79d3acd9cd5f069bb6a4420e844931d985cd3336467eda4892caf6b774bb1"
+    },
+    {
+      "path": "phases/10-tinh-chinh-llm/bai-188.md",
+      "bytes": 1858,
+      "sha256": "357b64b0e6e0fed7cd173abb71d6e5fa80cbbc28cbbf583d2cd0c9746a8ebf28"
+    },
+    {
+      "path": "phases/10-tinh-chinh-llm/bai-189.md",
+      "bytes": 1861,
+      "sha256": "5b260bf8e0f4108b328323b8285cb169eed5b47cbf7ae68706ba3e7dffff62e9"
+    },
+    {
+      "path": "phases/10-tinh-chinh-llm/bai-190.md",
+      "bytes": 1900,
+      "sha256": "75cf9fddbf808b9511f5c42ab2618a3353f68ad7bef9f1b3aee3565458f5a0bd"
+    },
+    {
+      "path": "phases/10-tinh-chinh-llm/bai-191.md",
+      "bytes": 1930,
+      "sha256": "ea1fc3ad6a802335f2128fb657477a2e392984e898fe5e2b592d3a9c8733572b"
+    },
+    {
+      "path": "phases/10-tinh-chinh-llm/bai-192.md",
+      "bytes": 1900,
+      "sha256": "f032cfa24e5d958186a784e95079112903d295d81b38b73b746be97b51e9d362"
+    },
+    {
+      "path": "phases/10-tinh-chinh-llm/bai-193.md",
+      "bytes": 1918,
+      "sha256": "eb7d8a8aabf39f550552e26eb25f0d3a48e5ad9bca1c024211a47b4eb6534cff"
+    },
+    {
+      "path": "phases/10-tinh-chinh-llm/bai-194.md",
+      "bytes": 1936,
+      "sha256": "e2077fbe26aab4d70aed7648ec0b636587f7ac4f2f5a3aa8c60f9c492e365728"
+    },
+    {
+      "path": "phases/10-tinh-chinh-llm/bai-195.md",
+      "bytes": 1927,
+      "sha256": "17bb1ae8a01213bd4f599fe397cbb5886712e88386360e2a8b440dedf6e48585"
+    },
+    {
+      "path": "phases/10-tinh-chinh-llm/bai-196.md",
+      "bytes": 1933,
+      "sha256": "754c8443d9b7c19e169ff83471030984fbc6973a8351d14b3deb2f8e564c5f07"
+    },
+    {
+      "path": "phases/10-tinh-chinh-llm/bai-197.md",
+      "bytes": 1921,
+      "sha256": "8556d0e1c0eacfc7b37f502e39963df9a194e139ed80c630c0de5851d537edf1"
+    },
+    {
+      "path": "phases/10-tinh-chinh-llm/bai-198.md",
+      "bytes": 1933,
+      "sha256": "266827b3fc3353aefb1fc27a7c7273e1a862acbf81c5b86c02d1366553ace889"
+    },
+    {
+      "path": "phases/10-tinh-chinh-llm/bai-199.md",
+      "bytes": 1909,
+      "sha256": "c1dc571051dae414411cd093c8e7327928b4082682455d491a3b780073605a46"
+    },
+    {
+      "path": "phases/10-tinh-chinh-llm/bai-200.md",
+      "bytes": 1906,
+      "sha256": "ecc6a97ab821abedfc8c29048db78f2257c337fd94203109e96716767962819c"
+    },
+    {
+      "path": "phases/10-tinh-chinh-llm/bai-201.md",
+      "bytes": 1912,
+      "sha256": "a148b492619cc9e685e26870ce8577f58914799c6b71b1b102556599318a0a8f"
+    },
+    {
+      "path": "phases/10-tinh-chinh-llm/bai-202.md",
+      "bytes": 1909,
+      "sha256": "c8795d5b1b9018cefba7af74360ae754166959326bf9a0cc0ddb5a205db5e297"
+    },
+    {
+      "path": "phases/11-llm-trong-san-pham/README.md",
+      "bytes": 1641,
+      "sha256": "bc7245c9cd1457316c2182ea708fde50a9bad7d9af00cc865edd245b11f8d4e8"
+    },
+    {
+      "path": "phases/11-llm-trong-san-pham/bai-203.md",
+      "bytes": 1938,
+      "sha256": "81bb4d413e674105e734f04efd4e300c79ae87feb7556461d84953f19608ed7f"
+    },
+    {
+      "path": "phases/11-llm-trong-san-pham/bai-204.md",
+      "bytes": 1908,
+      "sha256": "1e89c9d815f2ef8cec2c824a6fa71422f72803824661982638e9317986571438"
+    },
+    {
+      "path": "phases/11-llm-trong-san-pham/bai-205.md",
+      "bytes": 1866,
+      "sha256": "306e7460a3809764c0f49faad9c4b5ac02f31d8ea46f0ffeca4092b88ebba318"
+    },
+    {
+      "path": "phases/11-llm-trong-san-pham/bai-206.md",
+      "bytes": 1923,
+      "sha256": "e6c73e511d5ebc7b0a5e652e14fdfc542cae5ab0cdddbc127d9eb1f9925531c7"
+    },
+    {
+      "path": "phases/11-llm-trong-san-pham/bai-207.md",
+      "bytes": 1884,
+      "sha256": "9eb6f32dd6721ca1f7a740a5ca5c56a006599c4973e14fd1579ef5668b6bcebe"
+    },
+    {
+      "path": "phases/11-llm-trong-san-pham/bai-208.md",
+      "bytes": 1902,
+      "sha256": "58df5a7ae938db518d14f35a9715f022ac0d7cd74139728be4a12a7e4fcb97a1"
+    },
+    {
+      "path": "phases/11-llm-trong-san-pham/bai-209.md",
+      "bytes": 1887,
+      "sha256": "cd685441ba485e43bc8f906a7db104514e9b372807c112c3ee769ba6bac2d9ce"
+    },
+    {
+      "path": "phases/11-llm-trong-san-pham/bai-210.md",
+      "bytes": 1908,
+      "sha256": "d7f95b9c48685ec0ec1fb6ed8b3ef03465c185556d53362864a269d2e541b859"
+    },
+    {
+      "path": "phases/11-llm-trong-san-pham/bai-211.md",
+      "bytes": 1893,
+      "sha256": "93938e089c454bff633d6a7af9fd639c6dfdf9d7e0b7cb4f7f0028175dd719dd"
+    },
+    {
+      "path": "phases/11-llm-trong-san-pham/bai-212.md",
+      "bytes": 1887,
+      "sha256": "06b91de6ce5a5b2feff5f49cebf0e5fe3a535a4bde7188cfa02540b4d7905f01"
+    },
+    {
+      "path": "phases/11-llm-trong-san-pham/bai-213.md",
+      "bytes": 1884,
+      "sha256": "c684670b5d04f4c5d3cd0cbe78ac0fa9e80ec5cac28022c204804bfca3c3bc38"
+    },
+    {
+      "path": "phases/11-llm-trong-san-pham/bai-214.md",
+      "bytes": 1896,
+      "sha256": "bca89eb1ecb69e4cd279424e5199aba020d77953f2209b8b94196c6e02e10efb"
+    },
+    {
+      "path": "phases/11-llm-trong-san-pham/bai-215.md",
+      "bytes": 1902,
+      "sha256": "c4c85334089d4ec214602c11289d5e4a7b0d91f5e63700afac874c20f365c854"
+    },
+    {
+      "path": "phases/11-llm-trong-san-pham/bai-216.md",
+      "bytes": 1902,
+      "sha256": "0a32fc0ad8563d46f8f4b2dbb7529d9febec1bb0881f10a51b73530b2d4f0893"
+    },
+    {
+      "path": "phases/11-llm-trong-san-pham/bai-217.md",
+      "bytes": 1914,
+      "sha256": "f62f6a9d7a9d722b688b14e544b583b895eb99ad9bb25964fbcc1e042d25c662"
+    },
+    {
+      "path": "phases/11-llm-trong-san-pham/bai-218.md",
+      "bytes": 1914,
+      "sha256": "22031ec8b899cbf086943ac155e412793f515f6b4058d15166247fc39c6a5f4b"
+    },
+    {
+      "path": "phases/11-llm-trong-san-pham/bai-219.md",
+      "bytes": 1917,
+      "sha256": "ef6c300973a3258fea3c97656639c58585444610edfce00cdc248807bb3d8c71"
+    },
+    {
+      "path": "phases/11-llm-trong-san-pham/bai-220.md",
+      "bytes": 1878,
+      "sha256": "ae33b56d413c95551a8fb96b8ccd39286b09412df7139ad4ed18a4ce0d548f6e"
+    },
+    {
+      "path": "phases/11-llm-trong-san-pham/bai-221.md",
+      "bytes": 1917,
+      "sha256": "a7c8b69714043b032c2845e55302cff33b5009b16e6af62d370e54df66fd38b3"
+    },
+    {
+      "path": "phases/11-llm-trong-san-pham/bai-222.md",
+      "bytes": 1905,
+      "sha256": "65f97b84f671676992afb4600d536179f2f57e7e94af066fece59c3454eae8ab"
+    },
+    {
+      "path": "phases/11-llm-trong-san-pham/bai-223.md",
+      "bytes": 1914,
+      "sha256": "6063bfa9f9428f0bf0d0b9fb8b033b86fc5c33a4de5d25907707e9e5094b5e20"
+    },
+    {
+      "path": "phases/11-llm-trong-san-pham/bai-224.md",
+      "bytes": 1929,
+      "sha256": "d4838be14a2f158490033d0df52349aed7841a68824bfe363cd8a2ad6a36f7de"
+    },
+    {
+      "path": "phases/11-llm-trong-san-pham/bai-225.md",
+      "bytes": 1917,
+      "sha256": "670012b8e364162b1737781411646854f58bfc397ec8f34d5ca00f0ce5b7ef55"
+    },
+    {
+      "path": "phases/11-llm-trong-san-pham/bai-226.md",
+      "bytes": 1923,
+      "sha256": "e8ab9037087690ed1d96bf06fb687c4ad32e41a7df78eec69b35374daf602c7c"
+    },
+    {
+      "path": "phases/11-llm-trong-san-pham/bai-227.md",
+      "bytes": 1917,
+      "sha256": "ed3783b2e7e18271ee7b54f50a214aac36b80efe6e8c3c97acf4503d6e42e62a"
+    },
+    {
+      "path": "phases/11-llm-trong-san-pham/bai-228.md",
+      "bytes": 1896,
+      "sha256": "9df0dc754dbe6a6a19dca20a1e93c4e1a8aafc3de7982bdccb3a5ad16e656d47"
+    },
+    {
+      "path": "phases/11-llm-trong-san-pham/bai-229.md",
+      "bytes": 1914,
+      "sha256": "49cd4303019161f766212ecbd395877c55088ce94bc7c504b8c07688e36f5b60"
+    },
+    {
+      "path": "phases/11-llm-trong-san-pham/bai-230.md",
+      "bytes": 1914,
+      "sha256": "3abc1d14d887914b535e777fca1852f2a9e54e9fb0b63acb295b28435b0bbffa"
+    },
+    {
+      "path": "phases/11-llm-trong-san-pham/bai-231.md",
+      "bytes": 1926,
+      "sha256": "f795b2d97e8aea6d7d83e0966b8b7307e34425a1505aa30ab188adb2d3b406ba"
+    },
+    {
+      "path": "phases/11-llm-trong-san-pham/bai-232.md",
+      "bytes": 1917,
+      "sha256": "76b883e42e219ba862828ed0e829d0212a193432d48d7d82f728796a911f792e"
+    },
+    {
+      "path": "phases/12-da-phuong-thuc/README.md",
+      "bytes": 1141,
+      "sha256": "308e47d2d57e1705cfffaef86233581bc75e088f3899295adf5d073134e154f7"
+    },
+    {
+      "path": "phases/12-da-phuong-thuc/bai-233.md",
+      "bytes": 1910,
+      "sha256": "43f4546b25326f9b6e155568e5cc9e164b8d0ecd54d3e86b0d9f1e958999690f"
+    },
+    {
+      "path": "phases/12-da-phuong-thuc/bai-234.md",
+      "bytes": 1904,
+      "sha256": "1b9fad3b94df29a878eb4bf79318ae84e112cc45ae60aeb09bb358eaea9e59cd"
+    },
+    {
+      "path": "phases/12-da-phuong-thuc/bai-235.md",
+      "bytes": 1922,
+      "sha256": "94bd1634c98b910a8009876c6c62fe447682c8a156c323658bc39618ef2a845f"
+    },
+    {
+      "path": "phases/12-da-phuong-thuc/bai-236.md",
+      "bytes": 1868,
+      "sha256": "a27545430e17440b8b2c269511dcd70fbbc51029724e9f0a8700eda50730c6af"
+    },
+    {
+      "path": "phases/12-da-phuong-thuc/bai-237.md",
+      "bytes": 1904,
+      "sha256": "17f4f37d7bf60d1d53476438d9be6213ea7d0555c3c4f5f3c80f423ff30f9f6e"
+    },
+    {
+      "path": "phases/12-da-phuong-thuc/bai-238.md",
+      "bytes": 1907,
+      "sha256": "b00331db4bc600cd128754dc006214f85259b9019361104f1e975acb09c2828f"
+    },
+    {
+      "path": "phases/12-da-phuong-thuc/bai-239.md",
+      "bytes": 1928,
+      "sha256": "38e4b5d11b24fa255987dfaa0fd343d8638dc1d1af624ef2b51f8e22ad4caa76"
+    },
+    {
+      "path": "phases/12-da-phuong-thuc/bai-240.md",
+      "bytes": 1922,
+      "sha256": "262c512141510901e960df021421a1064f0578d323669cbe7d3eaeb24bd0c309"
+    },
+    {
+      "path": "phases/12-da-phuong-thuc/bai-241.md",
+      "bytes": 1928,
+      "sha256": "4bf5201b64f952f415364429659b78249e4058a40762f1bd79ae6b94bfc2cbd2"
+    },
+    {
+      "path": "phases/12-da-phuong-thuc/bai-242.md",
+      "bytes": 1919,
+      "sha256": "4b539e8cbd9662ef315e70d45bc3193b87411fbbc254b7ae43bda34e60861c25"
+    },
+    {
+      "path": "phases/12-da-phuong-thuc/bai-243.md",
+      "bytes": 1913,
+      "sha256": "146efb448f8c868e85e2515c1835e7603cca31897a297a4b8d7ccb109adee7c3"
+    },
+    {
+      "path": "phases/12-da-phuong-thuc/bai-244.md",
+      "bytes": 1943,
+      "sha256": "ad33968f272c49ca685febd2123516e4bd2c730f393c3844b972443921823926"
+    },
+    {
+      "path": "phases/12-da-phuong-thuc/bai-245.md",
+      "bytes": 1934,
+      "sha256": "cb37f01235dcf559534f214f1f45c2deafb0e0c652b971c09dac9ede42960718"
+    },
+    {
+      "path": "phases/12-da-phuong-thuc/bai-246.md",
+      "bytes": 1949,
+      "sha256": "82768386d274dd1a5ca26220e2e10f8e38c785d819e4d340de88f1ce15fd1ba4"
+    },
+    {
+      "path": "phases/12-da-phuong-thuc/bai-247.md",
+      "bytes": 1925,
+      "sha256": "25b0463e987bf8e72eaedb2a0c4cc74a3a7fd8fc0028753e0abe40d69e93c72c"
+    },
+    {
+      "path": "phases/12-da-phuong-thuc/bai-248.md",
+      "bytes": 1925,
+      "sha256": "8cf1de170545fa33ac23dee50de9321fbdb4ff7503b84cee1fe0fd3d29c162bd"
+    },
+    {
+      "path": "phases/12-da-phuong-thuc/bai-249.md",
+      "bytes": 1925,
+      "sha256": "eb69275fdef44377dfa99a284f3c38033d90e4eba6c3c760b2a3fc79dbcad9b2"
+    },
+    {
+      "path": "phases/12-da-phuong-thuc/bai-250.md",
+      "bytes": 1922,
+      "sha256": "7f85efaaefc32c15e369fb577d1d4617b5c95ab77f1867d7b440de2c6c311edb"
+    },
+    {
+      "path": "phases/13-mcp-va-cong-cu/README.md",
+      "bytes": 1898,
+      "sha256": "43093efe8556896521256ee13c48d322fa0d7bd5a759f75789988369bbff4576"
+    },
+    {
+      "path": "phases/13-mcp-va-cong-cu/bai-251.md",
+      "bytes": 1931,
+      "sha256": "3a1c95070f6f636dbc1149178cf906f15c103ab15feafc21208b23a57cf790b5"
+    },
+    {
+      "path": "phases/13-mcp-va-cong-cu/bai-252.md",
+      "bytes": 1889,
+      "sha256": "a7e094a3d35e84e1c31cd8f83c022cf2536f68187a8014d1e10d7e8e91ec4bb0"
+    },
+    {
+      "path": "phases/13-mcp-va-cong-cu/bai-253.md",
+      "bytes": 1931,
+      "sha256": "758dccad1bf24ba5217d17de41ef1761e28d47d10fc5b53c74e55dd0c6cab692"
+    },
+    {
+      "path": "phases/13-mcp-va-cong-cu/bai-254.md",
+      "bytes": 1874,
+      "sha256": "f944de32d5e5fd4fa20af2c5d11c4c332fb527391de5a8f7f32449883140bb5d"
+    },
+    {
+      "path": "phases/13-mcp-va-cong-cu/bai-255.md",
+      "bytes": 1871,
+      "sha256": "ac8f099c53c90b5b271bc9effc6f0faf72d0f61e7e1fba79ad07ff404bcfa51a"
+    },
+    {
+      "path": "phases/13-mcp-va-cong-cu/bai-256.md",
+      "bytes": 1871,
+      "sha256": "338b1b5a9ff35faefd3575af31e69be0e8dff860510b2ba605f56302e4b1e5b4"
+    },
+    {
+      "path": "phases/13-mcp-va-cong-cu/bai-257.md",
+      "bytes": 1898,
+      "sha256": "437427d5056799098bf5551ad38f1ed27f35987551c9880cd1a5365f5f6fc251"
+    },
+    {
+      "path": "phases/13-mcp-va-cong-cu/bai-258.md",
+      "bytes": 1892,
+      "sha256": "4b295323df323a7d20f431607d15ddb91641bab005ae05b75794fb8f0f7d04b1"
+    },
+    {
+      "path": "phases/13-mcp-va-cong-cu/bai-259.md",
+      "bytes": 1886,
+      "sha256": "5bb5f1b6896dfd0b84c32f322212e38cc81d6fc310fcb08280c99bbeec12df07"
+    },
+    {
+      "path": "phases/13-mcp-va-cong-cu/bai-260.md",
+      "bytes": 1886,
+      "sha256": "b43fb23b8a6abfbbc36f6918448e2675ee5c3d9ecadc6e4a01b7763e9388eee9"
+    },
+    {
+      "path": "phases/13-mcp-va-cong-cu/bai-261.md",
+      "bytes": 1883,
+      "sha256": "274b94402e2114ab921fd7e4c1ccbd89ae9e99249eade71804c4bc2dcd3bc488"
+    },
+    {
+      "path": "phases/13-mcp-va-cong-cu/bai-262.md",
+      "bytes": 1886,
+      "sha256": "d7ff5f5b88d5ccf9df9800f991eb95d88bf81c8d4e0ab529a9c226e3f79d3f37"
+    },
+    {
+      "path": "phases/13-mcp-va-cong-cu/bai-263.md",
+      "bytes": 1913,
+      "sha256": "007625d81c85e6ebfe8233af1d69ce245f366a359b0775344757385970c3e09b"
+    },
+    {
+      "path": "phases/13-mcp-va-cong-cu/bai-264.md",
+      "bytes": 1940,
+      "sha256": "ad3278a8e4e2d4d39c43038bea0f1b116e4d52596896ead90e672f9868e5ef9b"
+    },
+    {
+      "path": "phases/13-mcp-va-cong-cu/bai-265.md",
+      "bytes": 1940,
+      "sha256": "675d7566cd90137c72b9232e2242ce108e72d194d592010b97cc6c8c0f536456"
+    },
+    {
+      "path": "phases/13-mcp-va-cong-cu/bai-266.md",
+      "bytes": 1916,
+      "sha256": "7acb1d69624876cc2dfcc95b980d965ea1162ff1757fdb70c39cafe5c000ab50"
+    },
+    {
+      "path": "phases/13-mcp-va-cong-cu/bai-267.md",
+      "bytes": 1892,
+      "sha256": "989826e34703d2a0acc8d42bf716706c7278acb81f512a0be05dfba84df5a96c"
+    },
+    {
+      "path": "phases/13-mcp-va-cong-cu/bai-268.md",
+      "bytes": 1874,
+      "sha256": "da2be3f496db7003243d4f28c54aac2f645b3e3ba43c05e0354569457c4c3172"
+    },
+    {
+      "path": "phases/13-mcp-va-cong-cu/bai-269.md",
+      "bytes": 1922,
+      "sha256": "f7b85e25136d968ccb378d1fc2ed0da237a3e665ef498bc53305af1ef33bf317"
+    },
+    {
+      "path": "phases/13-mcp-va-cong-cu/bai-270.md",
+      "bytes": 1907,
+      "sha256": "c524e0a186c3b3fb3998fa120e346ab8dbc1f5225e7f2888c23c1cc371369f36"
+    },
+    {
+      "path": "phases/13-mcp-va-cong-cu/bai-271.md",
+      "bytes": 1919,
+      "sha256": "1676205a73577f584d93111aa5704d11d1e703c39092fa3732783219ae42f101"
+    },
+    {
+      "path": "phases/13-mcp-va-cong-cu/bai-272.md",
+      "bytes": 1934,
+      "sha256": "dd5d619f1330685efbf8d8a098665e6f7ba8fb1b6228622b51cbb24bbc750bd0"
+    },
+    {
+      "path": "phases/13-mcp-va-cong-cu/bai-273.md",
+      "bytes": 1889,
+      "sha256": "ad1069a60c72c796257675c2c7b80967ccc61b40a996853184870416a7e5cd3b"
+    },
+    {
+      "path": "phases/13-mcp-va-cong-cu/bai-274.md",
+      "bytes": 1892,
+      "sha256": "9c05c7d69414397b4c69a115346457ea0b3004186526591bd1141b85ae47df22"
+    },
+    {
+      "path": "phases/13-mcp-va-cong-cu/bai-275.md",
+      "bytes": 1892,
+      "sha256": "37fd9937305f1fbbcf5053ce58ee4bbca048b4c125ddab9763dd6dc0c10ee3ec"
+    },
+    {
+      "path": "phases/13-mcp-va-cong-cu/bai-276.md",
+      "bytes": 1934,
+      "sha256": "8df6b51277b9699d144f3919d5245a0f02ac3dca7d3f7b3564767f1ee2bd8225"
+    },
+    {
+      "path": "phases/13-mcp-va-cong-cu/bai-277.md",
+      "bytes": 1862,
+      "sha256": "e940024cdabdd3a04ed7bc01f50947ceecbfd258064132edda965d23eac38c22"
+    },
+    {
+      "path": "phases/13-mcp-va-cong-cu/bai-278.md",
+      "bytes": 1934,
+      "sha256": "dfe3c930a729c98655f099f4b870b5e6d07378b87b5ed55fc3779abbee8016b3"
+    },
+    {
+      "path": "phases/13-mcp-va-cong-cu/bai-279.md",
+      "bytes": 1910,
+      "sha256": "ba3b5a6674e7296dcb23939f0df712483f597d1bf2fe38a0c1a2a01db37a6ffd"
+    },
+    {
+      "path": "phases/13-mcp-va-cong-cu/bai-280.md",
+      "bytes": 1907,
+      "sha256": "5bd55d5c2438c613119a9e5130e3b3e949bd5fae6951a0bea3467145c6212ead"
+    },
+    {
+      "path": "phases/13-mcp-va-cong-cu/bai-281.md",
+      "bytes": 1907,
+      "sha256": "31b4820ac926e53b9a5cb39f6b9ac088b82582582d7b8a0adeedf6018f45a861"
+    },
+    {
+      "path": "phases/13-mcp-va-cong-cu/bai-282.md",
+      "bytes": 1889,
+      "sha256": "abc5a356cd3dde3bcb5c4a03e643e710ba83f6f2d1ef73c568f35d312157d0be"
+    },
+    {
+      "path": "phases/13-mcp-va-cong-cu/bai-283.md",
+      "bytes": 1883,
+      "sha256": "48cf335970f041999237c34665cc59211baa37218b8c46e5f96e462c4ec88570"
+    },
+    {
+      "path": "phases/13-mcp-va-cong-cu/bai-284.md",
+      "bytes": 1886,
+      "sha256": "4d2d509c4e558db70ac8f43d0dde78ce8f5b4b026a89f7714de153b9a06c5a57"
+    },
+    {
+      "path": "phases/13-mcp-va-cong-cu/bai-285.md",
+      "bytes": 1883,
+      "sha256": "b1734ee80f8d173cb9a907dc1ca576f8b50b9d7b1760c0788a17e5ca016ec07b"
+    },
+    {
+      "path": "phases/13-mcp-va-cong-cu/bai-286.md",
+      "bytes": 1955,
+      "sha256": "e11f7f7b1ec7857e6f25c8e731fc888f147eda3c353ad0a6e1b012b4c2b4b34a"
+    },
+    {
+      "path": "phases/14-ky-thuat-agent/README.md",
+      "bytes": 2636,
+      "sha256": "aad6d34b6fdfc2cb5bd99e8e982c6d927f0499713b5ff2052a74b85cd1cb9b50"
+    },
+    {
+      "path": "phases/14-ky-thuat-agent/bai-287.md",
+      "bytes": 1875,
+      "sha256": "887ad1a2d58e3de81ffd2ff6d3a924bbf4e499c6b3b910153c8df4436e354f49"
+    },
+    {
+      "path": "phases/14-ky-thuat-agent/bai-288.md",
+      "bytes": 1941,
+      "sha256": "69a7e53f421af3ba077430e35c1513b5b520152983bbfba91e6a334a8f1e30da"
+    },
+    {
+      "path": "phases/14-ky-thuat-agent/bai-289.md",
+      "bytes": 1947,
+      "sha256": "64a5601da21059d4701fcf6f0f8e64634e3b3a05c097ec398ffdab74463efed7"
+    },
+    {
+      "path": "phases/14-ky-thuat-agent/bai-290.md",
+      "bytes": 1929,
+      "sha256": "02f8a9342387ce8ea48948dd00fa03046efea7bcda966d434505c5f1721ecdd9"
+    },
+    {
+      "path": "phases/14-ky-thuat-agent/bai-291.md",
+      "bytes": 1905,
+      "sha256": "febb7189b58cb4c7c71f74684ed377318f60278356c0f7ef3f1c6011945d3e55"
+    },
+    {
+      "path": "phases/14-ky-thuat-agent/bai-292.md",
+      "bytes": 1905,
+      "sha256": "d5d913ac24273c36cadc95ced69bccaa1d76f6d1f2e6d8041dde75de22b273c0"
+    },
+    {
+      "path": "phases/14-ky-thuat-agent/bai-293.md",
+      "bytes": 1899,
+      "sha256": "68f486967a798457397b449da58f12fe12c28629b0a84ee6547c4b99cede4438"
+    },
+    {
+      "path": "phases/14-ky-thuat-agent/bai-294.md",
+      "bytes": 1899,
+      "sha256": "3b3ac1c99a414c5dfeadec23eb00027fb598ffe3ce66bd1c7ff4cea08528588f"
+    },
+    {
+      "path": "phases/14-ky-thuat-agent/bai-295.md",
+      "bytes": 1911,
+      "sha256": "0654330b351d380275fa5a56c07624792050e6a21727b09b981530ae82d88ab6"
+    },
+    {
+      "path": "phases/14-ky-thuat-agent/bai-296.md",
+      "bytes": 1935,
+      "sha256": "2463d4ae6372c06f5534962b23b4b70b18163a4d0b1c69f17f9f94ad00d5d59c"
+    },
+    {
+      "path": "phases/14-ky-thuat-agent/bai-297.md",
+      "bytes": 1914,
+      "sha256": "6a229af0c97474d032680fd3e00b7ed204f5ae2567b14812a542c996c2f04fb7"
+    },
+    {
+      "path": "phases/14-ky-thuat-agent/bai-298.md",
+      "bytes": 1884,
+      "sha256": "b1a778b7069c44cc320b77203511074c6350e473d88fff7285ea911e2258c920"
+    },
+    {
+      "path": "phases/14-ky-thuat-agent/bai-299.md",
+      "bytes": 1893,
+      "sha256": "91bbc54d52316873275cb917df669ac78d062c8d071075aba97dcceb77af1ddf"
+    },
+    {
+      "path": "phases/14-ky-thuat-agent/bai-300.md",
+      "bytes": 1923,
+      "sha256": "46ca344b619ff7cffc3e952afd650e8d531b1d07468244a0e61dcee7a64a9fba"
+    },
+    {
+      "path": "phases/14-ky-thuat-agent/bai-301.md",
+      "bytes": 1884,
+      "sha256": "b503aa7b367df709983c619fc7e31c33db52dbc1b7887a4f1a0257e306e1dc90"
+    },
+    {
+      "path": "phases/14-ky-thuat-agent/bai-302.md",
+      "bytes": 1920,
+      "sha256": "fdb7ed432dd52761676a8c9df99340078e9b3e7854645dc9cf2724cee4866c80"
+    },
+    {
+      "path": "phases/14-ky-thuat-agent/bai-303.md",
+      "bytes": 1923,
+      "sha256": "870a7fcc7ef5e60ca1d12cae56a109d4f5f2c9a94e411290564ffe1cb5c4d344"
+    },
+    {
+      "path": "phases/14-ky-thuat-agent/bai-304.md",
+      "bytes": 1911,
+      "sha256": "191aaf726fcd126a08b6e3584e528a953cebb9f138bd2fe985bebf93ea98043b"
+    },
+    {
+      "path": "phases/14-ky-thuat-agent/bai-305.md",
+      "bytes": 1887,
+      "sha256": "1618f02130f5c9b50c25e5dce94200134a4928b079199515ac47c7bac80f26ab"
+    },
+    {
+      "path": "phases/14-ky-thuat-agent/bai-306.md",
+      "bytes": 1884,
+      "sha256": "eb1c2ac0658dffbec0faca9a012664b3b3b95db7c64256f8a10c013b049322e4"
+    },
+    {
+      "path": "phases/14-ky-thuat-agent/bai-307.md",
+      "bytes": 1935,
+      "sha256": "75661625b24715c35fd531c0dd986fe535400b84058a3b4c57ef18c1a647d500"
+    },
+    {
+      "path": "phases/14-ky-thuat-agent/bai-308.md",
+      "bytes": 1908,
+      "sha256": "f0ecaa26e9a0028b1833bd08743dda8fdc7a760d02f88ed41449ea1d5aad7f12"
+    },
+    {
+      "path": "phases/14-ky-thuat-agent/bai-309.md",
+      "bytes": 1932,
+      "sha256": "c5f6a10b4f07d807ccce088622eef524fb5e6a0fb12a1edf2bac424b2faf2d95"
+    },
+    {
+      "path": "phases/14-ky-thuat-agent/bai-310.md",
+      "bytes": 1911,
+      "sha256": "d7b2d98fd13905f54fe3941543a4a0aa98f43a9c26ff2195d186f6cbf5427a87"
+    },
+    {
+      "path": "phases/14-ky-thuat-agent/bai-311.md",
+      "bytes": 1899,
+      "sha256": "1d8199a4d3adc6dc656862e2efa063410698b5090a86dc061fb7dd7b976079f1"
+    },
+    {
+      "path": "phases/14-ky-thuat-agent/bai-312.md",
+      "bytes": 1911,
+      "sha256": "61e32c69d037154e2cbd0db9284566b16a63974731e6e7cfc306fc18a5965f84"
+    },
+    {
+      "path": "phases/14-ky-thuat-agent/bai-313.md",
+      "bytes": 1911,
+      "sha256": "e9d379fa5ef85dd0088c747795f63077538de595c45b10ad4b796350b8987526"
+    },
+    {
+      "path": "phases/14-ky-thuat-agent/bai-314.md",
+      "bytes": 1890,
+      "sha256": "8fbc4eef1e814a083c4c7f6136a87045e7883890fae5974c2df63dcfd9b2e0e3"
+    },
+    {
+      "path": "phases/14-ky-thuat-agent/bai-315.md",
+      "bytes": 1893,
+      "sha256": "ea1e4bd831d2b007cb32f814771d16569721df7c79b45d61c92da5f809a786a1"
+    },
+    {
+      "path": "phases/14-ky-thuat-agent/bai-316.md",
+      "bytes": 1902,
+      "sha256": "cc5b899979cad4d8614204f643be07674297c7761edac85f1d200da1d83e7fa9"
+    },
+    {
+      "path": "phases/14-ky-thuat-agent/bai-317.md",
+      "bytes": 1914,
+      "sha256": "3aaa146c349d3544cda92c5d02d614d31681726229761f0f538f433458b0d469"
+    },
+    {
+      "path": "phases/14-ky-thuat-agent/bai-318.md",
+      "bytes": 1917,
+      "sha256": "2d7a483c62242a152180bca064f76fa7587bfb1f14cd5e3bb3847b737c66afe3"
+    },
+    {
+      "path": "phases/14-ky-thuat-agent/bai-319.md",
+      "bytes": 1908,
+      "sha256": "5f28ce830047d1e5ecfa45c4d49396a93ae38fad7ba324ac9ee1541cfe40a0e9"
+    },
+    {
+      "path": "phases/14-ky-thuat-agent/bai-320.md",
+      "bytes": 1908,
+      "sha256": "92e61dace9e73ac00faa876500465296c20566421455dd6580832d88938c307c"
+    },
+    {
+      "path": "phases/14-ky-thuat-agent/bai-321.md",
+      "bytes": 1890,
+      "sha256": "9c04211a20b061d8d00041eb7883ddef3a66dfd23961acbc6d6378ac8918d46f"
+    },
+    {
+      "path": "phases/14-ky-thuat-agent/bai-322.md",
+      "bytes": 1914,
+      "sha256": "6596e39c5eeb84cafd21c33fa40f8a70733b6da94459ce8fbc4a5f8db07e79f7"
+    },
+    {
+      "path": "phases/14-ky-thuat-agent/bai-323.md",
+      "bytes": 1908,
+      "sha256": "8037c073296964c135b227fc311072d5959db553628523b994ff4f403596437b"
+    },
+    {
+      "path": "phases/14-ky-thuat-agent/bai-324.md",
+      "bytes": 1914,
+      "sha256": "cb9387ed89f435c1dbabde2d316698ad2b97546330625977c692ae74feef4302"
+    },
+    {
+      "path": "phases/14-ky-thuat-agent/bai-325.md",
+      "bytes": 1899,
+      "sha256": "3e7ad08443395222cd186f49ba110dbdd3d0ecd7108278a979258be09be50793"
+    },
+    {
+      "path": "phases/14-ky-thuat-agent/bai-326.md",
+      "bytes": 1908,
+      "sha256": "79008b30e348798a2613078d5555aa567acc039d75fab8b6043913da29631c1a"
+    },
+    {
+      "path": "phases/14-ky-thuat-agent/bai-327.md",
+      "bytes": 1944,
+      "sha256": "e1122fe084895ec766549231b69cc9c603866a18b00dd1ee2939f4eebc11aedc"
+    },
+    {
+      "path": "phases/14-ky-thuat-agent/bai-328.md",
+      "bytes": 1926,
+      "sha256": "4548a2a3b034164f08b772d4763ed5bcbcc043899490d513f51ba365de2d155c"
+    },
+    {
+      "path": "phases/14-ky-thuat-agent/bai-329.md",
+      "bytes": 1887,
+      "sha256": "a0f3f684b4d5a70c89ba7f1104d714136fbbb54835d39015a77066d7a880afbf"
+    },
+    {
+      "path": "phases/14-ky-thuat-agent/bai-330.md",
+      "bytes": 1929,
+      "sha256": "ce7e45b99806c54d5334d7ade40c16823e8502b324a13399ce7e3eb470d08981"
+    },
+    {
+      "path": "phases/14-ky-thuat-agent/bai-331.md",
+      "bytes": 1884,
+      "sha256": "df8af50b454c4519814a593132a15faf52c84d51287ce4703fae1c30d9c542c5"
+    },
+    {
+      "path": "phases/14-ky-thuat-agent/bai-332.md",
+      "bytes": 1884,
+      "sha256": "1c26e1fdfcf2c69e4d718d6c729ae4d7b3cdefe21ef45b7f9b064571a07664af"
+    },
+    {
+      "path": "phases/14-ky-thuat-agent/bai-333.md",
+      "bytes": 1884,
+      "sha256": "9d7b8691b0156b01801df78d41a0be99f06bc7069d0b4ade99cfc1875b3b06d7"
+    },
+    {
+      "path": "phases/14-ky-thuat-agent/bai-334.md",
+      "bytes": 1902,
+      "sha256": "aa164e792fc39d8dbb6ed2b2249eabe38f2c61984f69fed132b8271f957dab21"
+    },
+    {
+      "path": "phases/15-da-agent-tu-chu/README.md",
+      "bytes": 1793,
+      "sha256": "830ff91f37eeb6691cae1b5b6d25e82a9d4d61d0aea92a5acab69b414ffdb8dc"
+    },
+    {
+      "path": "phases/15-da-agent-tu-chu/bai-335.md",
+      "bytes": 1931,
+      "sha256": "95f4e9d7021f84cd3eb6aad83a32b4e3461bcca4c5de3b0f24cf498104585444"
+    },
+    {
+      "path": "phases/15-da-agent-tu-chu/bai-336.md",
+      "bytes": 1946,
+      "sha256": "45a647539aa42872a498b93b68fb594e53f805478566c7f3c350c4659f0c7b11"
+    },
+    {
+      "path": "phases/15-da-agent-tu-chu/bai-337.md",
+      "bytes": 1919,
+      "sha256": "ee4817219bfda575a5d0905185f5a5784181dea77ed272412ec8619d26e6d3b5"
+    },
+    {
+      "path": "phases/15-da-agent-tu-chu/bai-338.md",
+      "bytes": 1922,
+      "sha256": "0a3b82370027372b70900320772ce1de552f9726a43e7db04d9dc257509598d2"
+    },
+    {
+      "path": "phases/15-da-agent-tu-chu/bai-339.md",
+      "bytes": 1934,
+      "sha256": "8f8034663d36d3a3f281e067bef613e79e5d5df1763e54631211405ac1b00c95"
+    },
+    {
+      "path": "phases/15-da-agent-tu-chu/bai-340.md",
+      "bytes": 1928,
+      "sha256": "03ab2cc1a1baa32c5782b6a50d26933a461f4148497603dc6186b79e362bbe64"
+    },
+    {
+      "path": "phases/15-da-agent-tu-chu/bai-341.md",
+      "bytes": 1928,
+      "sha256": "2914329cbb4636b0a667e0c0d0fffb7fb73ffe3d73f4070859d12abf3acad6fb"
+    },
+    {
+      "path": "phases/15-da-agent-tu-chu/bai-342.md",
+      "bytes": 1955,
+      "sha256": "2289c4156f2821c719a0b21657adab3cb36d619f37ee0fa3b44de4b04f877de0"
+    },
+    {
+      "path": "phases/15-da-agent-tu-chu/bai-343.md",
+      "bytes": 1958,
+      "sha256": "6c46f9c42185e36274e03c27398f2f5456c3ad770082bbc0286f73315cbefd94"
+    },
+    {
+      "path": "phases/15-da-agent-tu-chu/bai-344.md",
+      "bytes": 1916,
+      "sha256": "68e735bcaee86a6d3e08bb4036b85cfd2c7c11b6e03aae767a43f3bb57d70a34"
+    },
+    {
+      "path": "phases/15-da-agent-tu-chu/bai-345.md",
+      "bytes": 1928,
+      "sha256": "31b7b3e4603a090c6b8b5584ca448906332d2a24cee88b0c6233f88181e164b1"
+    },
+    {
+      "path": "phases/15-da-agent-tu-chu/bai-346.md",
+      "bytes": 1955,
+      "sha256": "9271914e99df157428c8efc887d5b368d55760625abf5b2486f784c2afd70d76"
+    },
+    {
+      "path": "phases/15-da-agent-tu-chu/bai-347.md",
+      "bytes": 1925,
+      "sha256": "8b3ceda81807bf549df7219f3ab98a0bc230914ce7224e3531617256353288cd"
+    },
+    {
+      "path": "phases/15-da-agent-tu-chu/bai-348.md",
+      "bytes": 1931,
+      "sha256": "2e484210658a299358a98038456e5da94c170f275713574da602ae8142d3f4ba"
+    },
+    {
+      "path": "phases/15-da-agent-tu-chu/bai-349.md",
+      "bytes": 1916,
+      "sha256": "a2fd8edbe6fcf94d49f122f7b78247b0ef131f1dec83da639c326b6d8c004560"
+    },
+    {
+      "path": "phases/15-da-agent-tu-chu/bai-350.md",
+      "bytes": 1928,
+      "sha256": "94692a9c1f7defef2eef2e3e6a8ec7aaafa456572a864bcbc40809398605e33b"
+    },
+    {
+      "path": "phases/15-da-agent-tu-chu/bai-351.md",
+      "bytes": 1922,
+      "sha256": "6de108b3e2f0def8ff8a6e26f683f45c481b8282507ee8f814f37b2f13c5fd9d"
+    },
+    {
+      "path": "phases/15-da-agent-tu-chu/bai-352.md",
+      "bytes": 1922,
+      "sha256": "a4ab30a5c52a4107d21f25b25456847312767406ed833ac5ac81f33e563c601a"
+    },
+    {
+      "path": "phases/15-da-agent-tu-chu/bai-353.md",
+      "bytes": 1922,
+      "sha256": "bf3665e33cd348150270c5987a4e790a693385b5d71b91d33add34b55a1899ee"
+    },
+    {
+      "path": "phases/15-da-agent-tu-chu/bai-354.md",
+      "bytes": 1955,
+      "sha256": "693d8c6766ac4705a8174b53ddb1bea187f6d0c9f424b1a72348ab4a76920a4f"
+    },
+    {
+      "path": "phases/15-da-agent-tu-chu/bai-355.md",
+      "bytes": 1922,
+      "sha256": "ef7d386ad3ab4975b517b51eb43b65dd7bb32522ac26edf8731a6b7e33f3d1dc"
+    },
+    {
+      "path": "phases/15-da-agent-tu-chu/bai-356.md",
+      "bytes": 1922,
+      "sha256": "181053eda5345a68293ae3ab80c618a05be179f3aa2b09db63e48bb7f68f6033"
+    },
+    {
+      "path": "phases/15-da-agent-tu-chu/bai-357.md",
+      "bytes": 1919,
+      "sha256": "03c4eed0b5299d5830524758d15f978c6fe77814562a33f4c9885f88db07a286"
+    },
+    {
+      "path": "phases/15-da-agent-tu-chu/bai-358.md",
+      "bytes": 1928,
+      "sha256": "6c6bb970da1fe3e0f6a28fe476871d0115aa5d1126cef4779114fd173d560df5"
+    },
+    {
+      "path": "phases/15-da-agent-tu-chu/bai-359.md",
+      "bytes": 1919,
+      "sha256": "9faebf55a8baa62124d930ff80967506ef57830c03b0357d4430761a8d04b9da"
+    },
+    {
+      "path": "phases/15-da-agent-tu-chu/bai-360.md",
+      "bytes": 1919,
+      "sha256": "a8a50fa49c190fcc8c7de1fa92337d1e83f831d94711492ca31a206e23aaa7fb"
+    },
+    {
+      "path": "phases/15-da-agent-tu-chu/bai-361.md",
+      "bytes": 1919,
+      "sha256": "573d0c2907c16932e8a69580e6980d69473be746bc2a4c84c37f907596aae42b"
+    },
+    {
+      "path": "phases/15-da-agent-tu-chu/bai-362.md",
+      "bytes": 1919,
+      "sha256": "e50df16aada0c80b03cfc81a5c19f21e0f46427b99d9321f586d8c4e40a6e5d7"
+    },
+    {
+      "path": "phases/15-da-agent-tu-chu/bai-363.md",
+      "bytes": 1919,
+      "sha256": "720911be921d09872a2c08c4b093fb2d54ea299023ae607c49785b8fb71e5127"
+    },
+    {
+      "path": "phases/15-da-agent-tu-chu/bai-364.md",
+      "bytes": 1919,
+      "sha256": "6e425c2a92ce2dc5708689c3dc2c39c22ae2e4e1d01f539ad79bbe4ba43f6873"
+    },
+    {
+      "path": "phases/15-da-agent-tu-chu/bai-365.md",
+      "bytes": 1931,
+      "sha256": "38a9377089b3c50b20110ab628e0566d2008dd5bcfe89ba9861cf0080d50ae44"
+    },
+    {
+      "path": "phases/15-da-agent-tu-chu/bai-366.md",
+      "bytes": 1937,
+      "sha256": "685d185564542ea3e12fa52d86961cda0edecf8b27b781f2cee43a00f9123cb7"
+    },
+    {
+      "path": "phases/16-kiem-dinh-an-toan/README.md",
+      "bytes": 1993,
+      "sha256": "60929c2ae3bbf0986957ddc1630c3db4c3d0a9a960deb3cefefd5867bd8f4cc8"
+    },
+    {
+      "path": "phases/16-kiem-dinh-an-toan/bai-367.md",
+      "bytes": 1943,
+      "sha256": "5083879af30dd3f1512d8aa1d1e7d513297b641179d6ddd85650637905d5ab20"
+    },
+    {
+      "path": "phases/16-kiem-dinh-an-toan/bai-368.md",
+      "bytes": 1934,
+      "sha256": "d9812dca1f50a1f2acd6ab75b4de0a2f001691bf09902e07c72d5875bb42ecd7"
+    },
+    {
+      "path": "phases/16-kiem-dinh-an-toan/bai-369.md",
+      "bytes": 1931,
+      "sha256": "3d2a94396e5b3111af25a5a7dcc77c4abb3dd1bce8f8212ee73543e5cc1f7c6a"
+    },
+    {
+      "path": "phases/16-kiem-dinh-an-toan/bai-370.md",
+      "bytes": 1934,
+      "sha256": "13343008c6668e85ffe1a1a8e8808ae410cefab6861468a99ee00d61c4a5c587"
+    },
+    {
+      "path": "phases/16-kiem-dinh-an-toan/bai-371.md",
+      "bytes": 1925,
+      "sha256": "36c090ffcf6534f37601b37f7f18b5554607cba514dd7794f0132b45150dc10d"
+    },
+    {
+      "path": "phases/16-kiem-dinh-an-toan/bai-372.md",
+      "bytes": 1946,
+      "sha256": "9e7843ba4b583686c0160aac8b21f2a861b60da0c5500125f3690d7899cec752"
+    },
+    {
+      "path": "phases/16-kiem-dinh-an-toan/bai-373.md",
+      "bytes": 1922,
+      "sha256": "5b858686cd3f66a100f97b4f2f4abdff8bc3011b9ecb47e1fffdb55756cd9c08"
+    },
+    {
+      "path": "phases/16-kiem-dinh-an-toan/bai-374.md",
+      "bytes": 1934,
+      "sha256": "5937c4933c522fb2171b00a77dfab88a6c6a4ebca2e5c625f1394bb215dd9898"
+    },
+    {
+      "path": "phases/16-kiem-dinh-an-toan/bai-375.md",
+      "bytes": 1904,
+      "sha256": "a3b0cf2f06eaaa4e678a9aa6ec1f8288dadd334092a2a75adc17b41af2f4ca13"
+    },
+    {
+      "path": "phases/16-kiem-dinh-an-toan/bai-376.md",
+      "bytes": 1916,
+      "sha256": "862ce8a0cd51033653f1f0fa15d8b10d430ab1cacc2a05ef05bf3c56dd22438a"
+    },
+    {
+      "path": "phases/16-kiem-dinh-an-toan/bai-377.md",
+      "bytes": 1925,
+      "sha256": "9efc3c061f094b6e8eda60a4a78d614e1a77308f6ee36a925506146fc64cef5e"
+    },
+    {
+      "path": "phases/16-kiem-dinh-an-toan/bai-378.md",
+      "bytes": 1895,
+      "sha256": "a57932dcafe51bdda1c3ed59aee2cc8ea33525d2cecd0783033e9cd59192fd82"
+    },
+    {
+      "path": "phases/16-kiem-dinh-an-toan/bai-379.md",
+      "bytes": 1925,
+      "sha256": "af3f619741f7d089741bd4ce3cb0393dc7c7f1d71697663074894542b5894956"
+    },
+    {
+      "path": "phases/16-kiem-dinh-an-toan/bai-380.md",
+      "bytes": 1904,
+      "sha256": "6342b42324a8caaf7065a503690711116b5e5f199dff40fac51d217a5e207be2"
+    },
+    {
+      "path": "phases/16-kiem-dinh-an-toan/bai-381.md",
+      "bytes": 1901,
+      "sha256": "c879cc96e9404d9f9323236f17f8aa629973bd1886f5c6542b23425291f420d9"
+    },
+    {
+      "path": "phases/16-kiem-dinh-an-toan/bai-382.md",
+      "bytes": 1907,
+      "sha256": "8df2e00439ec0403c688639d5b71e9f70f8ff839f412bc4ae688a60dae91ac0a"
+    },
+    {
+      "path": "phases/16-kiem-dinh-an-toan/bai-383.md",
+      "bytes": 1922,
+      "sha256": "e578d62ce39f7f9e2202b901b678c66c3c7dc11843499d66adf10b00b966e822"
+    },
+    {
+      "path": "phases/16-kiem-dinh-an-toan/bai-384.md",
+      "bytes": 1916,
+      "sha256": "8bd7bc70f42ddb87b5f608943f69265248ccc2a589a0c5059be639d875ee1111"
+    },
+    {
+      "path": "phases/16-kiem-dinh-an-toan/bai-385.md",
+      "bytes": 1925,
+      "sha256": "1af5843b7140d6a4b060730b40af1dbd1139cbd13a159403420d4821a0b54341"
+    },
+    {
+      "path": "phases/16-kiem-dinh-an-toan/bai-386.md",
+      "bytes": 1937,
+      "sha256": "5583f198e870c86dfad3af41ed8112d6390d1334e9b2ec12a3e12b2020431c94"
+    },
+    {
+      "path": "phases/16-kiem-dinh-an-toan/bai-387.md",
+      "bytes": 1964,
+      "sha256": "7817638efa4ad4ae9996bca8eb7ac56b15abb774463cc11cab357dc4066d3304"
+    },
+    {
+      "path": "phases/16-kiem-dinh-an-toan/bai-388.md",
+      "bytes": 1916,
+      "sha256": "f98101faf49e00726dfce1aab2735c87cce9df386f45f292c1e3128447aa5aab"
+    },
+    {
+      "path": "phases/16-kiem-dinh-an-toan/bai-389.md",
+      "bytes": 1925,
+      "sha256": "cce33401b5a990b1714a996470878a53e03dd6254937739f3af3bae65b2bc4ce"
+    },
+    {
+      "path": "phases/16-kiem-dinh-an-toan/bai-390.md",
+      "bytes": 1910,
+      "sha256": "11706735b5eee7c2904f58a58b229efff5e0b04903e4c9928bd307b2e7d2fab9"
+    },
+    {
+      "path": "phases/16-kiem-dinh-an-toan/bai-391.md",
+      "bytes": 1955,
+      "sha256": "68cfe02e5f9f6ec2b5e0b5b1f30646edd00a1d94d1f274e9881b7bdfad6eafad"
+    },
+    {
+      "path": "phases/16-kiem-dinh-an-toan/bai-392.md",
+      "bytes": 1934,
+      "sha256": "b4f68b6f1e8f54e400051325ee98897d52924f3751f5ea09f4fbcc1df183e3eb"
+    },
+    {
+      "path": "phases/16-kiem-dinh-an-toan/bai-393.md",
+      "bytes": 1937,
+      "sha256": "dcd57c284527a73b3ffa374e086b406b47f1a7e942e9c7e1e4c4121d9261e8ac"
+    },
+    {
+      "path": "phases/16-kiem-dinh-an-toan/bai-394.md",
+      "bytes": 1910,
+      "sha256": "447bb85ccc87e0751fe8322914b67c4e46f17ddce04caef8f95893d79a73de5d"
+    },
+    {
+      "path": "phases/16-kiem-dinh-an-toan/bai-395.md",
+      "bytes": 1949,
+      "sha256": "0cfc2b4620fa65448ce1451acd9f0c80315dda7a0033d8266d5b275c41b1ac1c"
+    },
+    {
+      "path": "phases/16-kiem-dinh-an-toan/bai-396.md",
+      "bytes": 1898,
+      "sha256": "6f5ba33859fd494c2b242bd1f8e8d849ead43b37237de0a84e39f464ffedf23e"
+    },
+    {
+      "path": "phases/16-kiem-dinh-an-toan/bai-397.md",
+      "bytes": 1901,
+      "sha256": "6b1821ff61ac5a533ad45055c3d3c6508ca6d9339a768588d2659f2b28c78abf"
+    },
+    {
+      "path": "phases/16-kiem-dinh-an-toan/bai-398.md",
+      "bytes": 1907,
+      "sha256": "bd891529046adcea9736b54616ab1520fb2c2c244a762d292effc1e1c2954577"
+    },
+    {
+      "path": "phases/16-kiem-dinh-an-toan/bai-399.md",
+      "bytes": 1928,
+      "sha256": "9b966d6a3cc1c40eb44ab4294175a382175f54140b164b322d08da8030f426d0"
+    },
+    {
+      "path": "phases/16-kiem-dinh-an-toan/bai-400.md",
+      "bytes": 1931,
+      "sha256": "224a3d24339009fbdf41f521738ed85d6f717ac421eea36ddb84bccb22827e7d"
+    },
+    {
+      "path": "phases/16-kiem-dinh-an-toan/bai-401.md",
+      "bytes": 1931,
+      "sha256": "28c82e739c7b5c09974a439ee89023297031dab325779d8e7f65d3aa370b0744"
+    },
+    {
+      "path": "phases/16-kiem-dinh-an-toan/bai-402.md",
+      "bytes": 1955,
+      "sha256": "e91dbf0ae1dfebdff15181c73a1a5804bcf43c2a893c713f1237be90d24003c3"
+    },
+    {
+      "path": "phases/17-trien-khai-production/README.md",
+      "bytes": 1875,
+      "sha256": "7375954b23284530d4efa32dca57d919b5ea5161b4421c378712791f4c9293ce"
+    },
+    {
+      "path": "phases/17-trien-khai-production/bai-403.md",
+      "bytes": 1905,
+      "sha256": "66957a349d27430dab9fe375803b9b825d20ef76135af362a2d9327fc1d8408e"
+    },
+    {
+      "path": "phases/17-trien-khai-production/bai-404.md",
+      "bytes": 1869,
+      "sha256": "e33c274b6eb9684f0cc4adc6c6d23a1970b44bbbaeef5c218b0f3d52af2974ec"
+    },
+    {
+      "path": "phases/17-trien-khai-production/bai-405.md",
+      "bytes": 1905,
+      "sha256": "1081381c7edbc13a53d4abc8ebe7d884170137e9348ff862278a9e6b4e599b48"
+    },
+    {
+      "path": "phases/17-trien-khai-production/bai-406.md",
+      "bytes": 1896,
+      "sha256": "1f20958b2b52f32bfa607a579e945638d880cadb9e8fde3a60c29ee9b311799b"
+    },
+    {
+      "path": "phases/17-trien-khai-production/bai-407.md",
+      "bytes": 1851,
+      "sha256": "04a52714f90696451d2f7c665c5e3294c8701e9c67fbd426918f3bfeda6d292c"
+    },
+    {
+      "path": "phases/17-trien-khai-production/bai-408.md",
+      "bytes": 1881,
+      "sha256": "dd9e79ff9e43caaf6031fef6f0a034b9eef185834d3a9601adc29b1164343c06"
+    },
+    {
+      "path": "phases/17-trien-khai-production/bai-409.md",
+      "bytes": 1914,
+      "sha256": "aa564b639bc2899507be45b75a72bf780e607ee00113bcabe1b00ed888cca91a"
+    },
+    {
+      "path": "phases/17-trien-khai-production/bai-410.md",
+      "bytes": 1875,
+      "sha256": "71c67b8b01fe2c7cac87818b694aee9dae241532901cf140b951af46280337d2"
+    },
+    {
+      "path": "phases/17-trien-khai-production/bai-411.md",
+      "bytes": 1908,
+      "sha256": "f50e60d7f73238c35679a3b73bbb1b5e400bbb00641fd46173627a4b23e22571"
+    },
+    {
+      "path": "phases/17-trien-khai-production/bai-412.md",
+      "bytes": 1881,
+      "sha256": "d9bcebba5069fd0f6c2e09d1e496c5880ff764a5a516ab411923f3e6be251e0d"
+    },
+    {
+      "path": "phases/17-trien-khai-production/bai-413.md",
+      "bytes": 1914,
+      "sha256": "6e71b1bf71e69f274b860d07477693a6ecb761202f707e7bec1cdc98a288030e"
+    },
+    {
+      "path": "phases/17-trien-khai-production/bai-414.md",
+      "bytes": 1887,
+      "sha256": "7cb44762311e32f92243614a62a542faf4b67b9c41ab68fdf4c0c17f7d79572e"
+    },
+    {
+      "path": "phases/17-trien-khai-production/bai-415.md",
+      "bytes": 1851,
+      "sha256": "3cba91841f25dbc6b4e727ce94d510be909094ab7d92b5617f44ec670bb80d01"
+    },
+    {
+      "path": "phases/17-trien-khai-production/bai-416.md",
+      "bytes": 1902,
+      "sha256": "1d7dae55908a1875f46676f15199da47f88aae14820be025bb3a6bdbf74dfb2f"
+    },
+    {
+      "path": "phases/17-trien-khai-production/bai-417.md",
+      "bytes": 1935,
+      "sha256": "dac78ce4b697bc57e902be00f4f6544c200b1e6e0e94e3e56d4ef0f43367942f"
+    },
+    {
+      "path": "phases/17-trien-khai-production/bai-418.md",
+      "bytes": 1911,
+      "sha256": "f803df54e2843c6f7ea2cc72690aa58a995c39d160a9ed851ec56125ecac9f11"
+    },
+    {
+      "path": "phases/17-trien-khai-production/bai-419.md",
+      "bytes": 1905,
+      "sha256": "dc718c747a81c346c538ee67f6964b7e313343ff316348ae58b954f82dfcaf0d"
+    },
+    {
+      "path": "phases/17-trien-khai-production/bai-420.md",
+      "bytes": 1902,
+      "sha256": "d6ed17a6005324b569d6cd2a20b68861fcc65fa6f922f49b5938a2f56e9a2a30"
+    },
+    {
+      "path": "phases/17-trien-khai-production/bai-421.md",
+      "bytes": 1899,
+      "sha256": "79788480a9ddc4abf7dc9a543c83b188adc5986a93eed7b8a512eeabb4412c0a"
+    },
+    {
+      "path": "phases/17-trien-khai-production/bai-422.md",
+      "bytes": 1890,
+      "sha256": "e24c80fe331a6320cf00e0c92e1d77858035842e31765bdb2a5798eba5a02055"
+    },
+    {
+      "path": "phases/17-trien-khai-production/bai-423.md",
+      "bytes": 1908,
+      "sha256": "6396bfa2039c3780abde82fc04e2adf4bb4da1552d4b1a0aa51a24f5de5537e0"
+    },
+    {
+      "path": "phases/17-trien-khai-production/bai-424.md",
+      "bytes": 1893,
+      "sha256": "94ef4c00c54fd304be367931f01049eb724219c3a78e789208d9bc6787d8a675"
+    },
+    {
+      "path": "phases/17-trien-khai-production/bai-425.md",
+      "bytes": 1872,
+      "sha256": "de41a0d339c90135e05281511d348df75f95d2039e4c8514eb747aeb670971ae"
+    },
+    {
+      "path": "phases/17-trien-khai-production/bai-426.md",
+      "bytes": 1893,
+      "sha256": "f4c2d2efeeff9fa6dc6a611bfd215e72de6137f9c258246beba65b2b724edcc0"
+    },
+    {
+      "path": "phases/17-trien-khai-production/bai-427.md",
+      "bytes": 1905,
+      "sha256": "efb7249c8f38527bb991679465330e98ee421315cb26c71ac1547ca1e8d0607c"
+    },
+    {
+      "path": "phases/17-trien-khai-production/bai-428.md",
+      "bytes": 1914,
+      "sha256": "160da9a225dda8f8ac4ab93f364bc69c2717b9aea6edea5a844a66737975e1f2"
+    },
+    {
+      "path": "phases/17-trien-khai-production/bai-429.md",
+      "bytes": 1905,
+      "sha256": "4bbe9ba205bfb497b2496853aff190714ffedf949fd9d6472eacfd0120c91517"
+    },
+    {
+      "path": "phases/17-trien-khai-production/bai-430.md",
+      "bytes": 1926,
+      "sha256": "05c8afdbe51e527f409208b38df9ca7d16dd2428260ca83ea23c405f28adaf77"
+    },
+    {
+      "path": "phases/17-trien-khai-production/bai-431.md",
+      "bytes": 1869,
+      "sha256": "794b20be574dc0189b5d9e52086578d354bc453ef833ff708ee4f4e8f5048fb2"
+    },
+    {
+      "path": "phases/17-trien-khai-production/bai-432.md",
+      "bytes": 1917,
+      "sha256": "cec741736d4a31a100511ab57347e4a7f4382529949ea5857f94e758c7186e57"
+    },
+    {
+      "path": "phases/17-trien-khai-production/bai-433.md",
+      "bytes": 1890,
+      "sha256": "b2346710c736698fd5fc0277c6c31a3440b50d7bb62b79fc93d4abf99c21a5a4"
+    },
+    {
+      "path": "phases/17-trien-khai-production/bai-434.md",
+      "bytes": 1908,
+      "sha256": "ea6c429f4531e9e80e9b00ba37f050487556cb8d96057873a9408ba872d6d3f3"
+    },
+    {
+      "path": "phases/17-trien-khai-production/bai-435.md",
+      "bytes": 1908,
+      "sha256": "a12feb45352d7449a75645773d2e493f9466d8a23e289d66615c0b53e23caec1"
+    },
+    {
+      "path": "phases/17-trien-khai-production/bai-436.md",
+      "bytes": 1860,
+      "sha256": "5a6cfec7d15ac75e12c13308de1f9d2fba4055789c9e2ff054bebb0c6526e29b"
+    },
+    {
+      "path": "phases/17-trien-khai-production/bai-437.md",
+      "bytes": 1899,
+      "sha256": "d269d7d075124d92d73ea969b2e5b06337ae4744abf15fb2dcb8eae398515122"
+    },
+    {
+      "path": "phases/17-trien-khai-production/bai-438.md",
+      "bytes": 1947,
+      "sha256": "e7d5bd3b45366cbf844eb2f2af204683d636d8eb108770f1729a57bdbfb38b1e"
+    },
+    {
+      "path": "phases/18-san-pham-kiem-tien/README.md",
+      "bytes": 1765,
+      "sha256": "82ddcba7845a5c40697d023c23cb015855425ce441db520332b2a205897bb2ea"
+    },
+    {
+      "path": "phases/18-san-pham-kiem-tien/bai-439.md",
+      "bytes": 1938,
+      "sha256": "e3070e6973147ff959d11bc3f0e172a4e3ca23521133440ca9c6ec994378787e"
+    },
+    {
+      "path": "phases/18-san-pham-kiem-tien/bai-440.md",
+      "bytes": 1917,
+      "sha256": "f3647e5a25c33a8a6e25c84b7c2114e3e7f0e696e0f538c867b7d8618f2cb022"
+    },
+    {
+      "path": "phases/18-san-pham-kiem-tien/bai-441.md",
+      "bytes": 1920,
+      "sha256": "b20169c61382a366c392830cc179f9878395ec0f4127b8f138f38cd9c8f8582e"
+    },
+    {
+      "path": "phases/18-san-pham-kiem-tien/bai-442.md",
+      "bytes": 1878,
+      "sha256": "40ba90f28e260a39963da1553fee14016323ff9ff842246d8d7fa2700b6e6370"
+    },
+    {
+      "path": "phases/18-san-pham-kiem-tien/bai-443.md",
+      "bytes": 1935,
+      "sha256": "7b9890eb92b36a4c06bf2729ab4ee001cba5b6289897dbc440a0036e92a241e7"
+    },
+    {
+      "path": "phases/18-san-pham-kiem-tien/bai-444.md",
+      "bytes": 1893,
+      "sha256": "018b7f95e7ea18aef329c93767ae917833a2e398ac829c6dd4bddfc0e37cada9"
+    },
+    {
+      "path": "phases/18-san-pham-kiem-tien/bai-445.md",
+      "bytes": 1908,
+      "sha256": "9a64e49c5c5d8d1808129bf5d38b925dc62d6776daed0a4cf7ad8c5e1d50ddc7"
+    },
+    {
+      "path": "phases/18-san-pham-kiem-tien/bai-446.md",
+      "bytes": 1893,
+      "sha256": "18d82c3b45c80a45791461f7d53dd5da9bd259de058cd5e85ff817f405b77795"
+    },
+    {
+      "path": "phases/18-san-pham-kiem-tien/bai-447.md",
+      "bytes": 1890,
+      "sha256": "8b06de20855b48745b2e05d67811e46558a58795ffd85e85269f16d502123322"
+    },
+    {
+      "path": "phases/18-san-pham-kiem-tien/bai-448.md",
+      "bytes": 1911,
+      "sha256": "14e7deea6cb347a6bca0f86ec37c089495b8dd949d1c2b4091a7cc3594fd0970"
+    },
+    {
+      "path": "phases/18-san-pham-kiem-tien/bai-449.md",
+      "bytes": 1893,
+      "sha256": "583bb1f64162c2bec8d452b7cffa99d97be2c5700b70913190758af3144afb88"
+    },
+    {
+      "path": "phases/18-san-pham-kiem-tien/bai-450.md",
+      "bytes": 1911,
+      "sha256": "7d6ac1c09acf606ddb4680f8bc989ebe9f903a3db66f4fb30113bb1ec36a9b56"
+    },
+    {
+      "path": "phases/18-san-pham-kiem-tien/bai-451.md",
+      "bytes": 1920,
+      "sha256": "70de6494debf4788fab0ad5968fd30f682c30571c6826a3fff29b80af12aa1e1"
+    },
+    {
+      "path": "phases/18-san-pham-kiem-tien/bai-452.md",
+      "bytes": 1896,
+      "sha256": "78306472776b231da9a399d63f8d35cf758078b253403618b3e1b5269bfe6aeb"
+    },
+    {
+      "path": "phases/18-san-pham-kiem-tien/bai-453.md",
+      "bytes": 1917,
+      "sha256": "01ad20c41fd62083ca37fca607f51b013239ac9fe5328f731e8b554c6e787843"
+    },
+    {
+      "path": "phases/18-san-pham-kiem-tien/bai-454.md",
+      "bytes": 1944,
+      "sha256": "d04f4190fc2d9795aa56a72286654ab5403d7b4457b69c87f3e6be97614d16b2"
+    },
+    {
+      "path": "phases/18-san-pham-kiem-tien/bai-455.md",
+      "bytes": 1929,
+      "sha256": "0e6a5b9dc3ed3721b10bdf06b25634d20bab518b9b3ac45068c310f3c294213b"
+    },
+    {
+      "path": "phases/18-san-pham-kiem-tien/bai-456.md",
+      "bytes": 1908,
+      "sha256": "c3d4fe9e348c55852d6d2b7eb52dca8471528e0e267348d969ada8774f8086c6"
+    },
+    {
+      "path": "phases/18-san-pham-kiem-tien/bai-457.md",
+      "bytes": 1905,
+      "sha256": "f6527aaeb1b4d398203d99f9c4e3f2efad21bb297b72db4dc7548e4d08bfd7a6"
+    },
+    {
+      "path": "phases/18-san-pham-kiem-tien/bai-458.md",
+      "bytes": 1923,
+      "sha256": "c5d0b9597e9ad42f07becfda7963f46be2167bb458d80c11a31cbdfbae5fec04"
+    },
+    {
+      "path": "phases/18-san-pham-kiem-tien/bai-459.md",
+      "bytes": 1899,
+      "sha256": "3a07e4da607c65ef866fb9d3898ab7cd841ef8295703c31b5cdcc119c2efacce"
+    },
+    {
+      "path": "phases/18-san-pham-kiem-tien/bai-460.md",
+      "bytes": 1875,
+      "sha256": "88422d4eb976d270957f6f984e89183a4326f797bb565c05db67c5eadef69bdd"
+    },
+    {
+      "path": "phases/18-san-pham-kiem-tien/bai-461.md",
+      "bytes": 1905,
+      "sha256": "f11b4e88fdc95c549fd1695431440738e612c892e08409b7e0a2eae9c24de731"
+    },
+    {
+      "path": "phases/18-san-pham-kiem-tien/bai-462.md",
+      "bytes": 1899,
+      "sha256": "6e5d654740f0394b4a7bb396ac8c0fffe10543e09771ccca65618cb32d355991"
+    },
+    {
+      "path": "phases/18-san-pham-kiem-tien/bai-463.md",
+      "bytes": 1884,
+      "sha256": "159bf40a56d4a5cb5f6608a2a7a8de34240a356f1203fb77c5cd09a9c4ee9263"
+    },
+    {
+      "path": "phases/18-san-pham-kiem-tien/bai-464.md",
+      "bytes": 1899,
+      "sha256": "35a1bf992b647acb035d9b7e066ec87e9485731423b0026af6d690556205a084"
+    },
+    {
+      "path": "phases/18-san-pham-kiem-tien/bai-465.md",
+      "bytes": 1941,
+      "sha256": "dd2b2036eda17ea634fc5867c0eecffa8b472b3443eca7be4b7b4742ffd2de19"
+    },
+    {
+      "path": "phases/18-san-pham-kiem-tien/bai-466.md",
+      "bytes": 1914,
+      "sha256": "acba5fea1bb1a6e00b3b6cf209c89f10bc1f9ff2569fee149815545ec4dece7e"
+    },
+    {
+      "path": "phases/18-san-pham-kiem-tien/bai-467.md",
+      "bytes": 1914,
+      "sha256": "d27710762628a38f300cf8cc6b62a8c1318caf986889a0cf27e00f3397cd8c0c"
+    },
+    {
+      "path": "phases/18-san-pham-kiem-tien/bai-468.md",
+      "bytes": 1914,
+      "sha256": "e2d4927092ce95c9ea4da3403af3501bde9227681b32415e84287398a5f97580"
+    },
+    {
+      "path": "phases/18-san-pham-kiem-tien/bai-469.md",
+      "bytes": 1914,
+      "sha256": "2fc683cb171f2573ce65cb7266ba0bfb0e9df45128543c4d28131e75d5b3f07f"
+    },
+    {
+      "path": "phases/18-san-pham-kiem-tien/bai-470.md",
+      "bytes": 1905,
+      "sha256": "da9dd022bc13a293952be2765572e32a66d0eb5d29d9cb0895ac3f6e605350fd"
+    },
+    {
+      "path": "phases/19-du-an-tong-ket/README.md",
+      "bytes": 2850,
+      "sha256": "d5cbc6e7f41e439e6afa3845dc5ebdd31fc1975024bc7197ea9253f6c019ce5f"
+    },
+    {
+      "path": "phases/19-du-an-tong-ket/bai-471.md",
+      "bytes": 1903,
+      "sha256": "9bb89ab0625014b19987bd00d66be172f17e233fad91bfa1c3a6b10ca7298f72"
+    },
+    {
+      "path": "phases/19-du-an-tong-ket/bai-472.md",
+      "bytes": 1903,
+      "sha256": "635104fff8fa4cb9dad78d43462e9338ac6307054fc35a8e5af73eca8c603dff"
+    },
+    {
+      "path": "phases/19-du-an-tong-ket/bai-473.md",
+      "bytes": 1903,
+      "sha256": "a219b5f8f59d55a852e2ae2a5e8b88c257d75492bf59ef02d099094c48c11ae7"
+    },
+    {
+      "path": "phases/19-du-an-tong-ket/bai-474.md",
+      "bytes": 1903,
+      "sha256": "efb547d4a8329d4b2d86eae46ab90a9e9d2da075902bbaa4c3f3c95add074ca7"
+    },
+    {
+      "path": "phases/19-du-an-tong-ket/bai-475.md",
+      "bytes": 1903,
+      "sha256": "f5b0f91c1e2493f7e37d6bd8ca300915efcd88a57cbdebf03b1519f31e11b9f7"
+    },
+    {
+      "path": "phases/19-du-an-tong-ket/bai-476.md",
+      "bytes": 1903,
+      "sha256": "e6fb8a77f2ef38cff1c9a51945b092ff25fc0ee4eed50c61714d451b23be8de2"
+    },
+    {
+      "path": "phases/19-du-an-tong-ket/bai-477.md",
+      "bytes": 1903,
+      "sha256": "4d8e4a7e26b05f505ff2fcfe886f68dfbd2e9d691d0af2a38455b795d9c8a262"
+    },
+    {
+      "path": "phases/19-du-an-tong-ket/bai-478.md",
+      "bytes": 1903,
+      "sha256": "2bd3ed63959b2c4eb25b0624b46179eb8e55c3ab79411b4569f92f4595a7dde9"
+    },
+    {
+      "path": "phases/19-du-an-tong-ket/bai-479.md",
+      "bytes": 1903,
+      "sha256": "fffad89185b151c40cf4dc87678692e4ccc8cf637eef645aaac30a3d2c4a3802"
+    },
+    {
+      "path": "phases/19-du-an-tong-ket/bai-480.md",
+      "bytes": 1906,
+      "sha256": "0fdc35bd7e96a9dda653a4f0f329067c85940ef30bf08e031c0d30e7058c322a"
+    },
+    {
+      "path": "phases/19-du-an-tong-ket/bai-481.md",
+      "bytes": 1906,
+      "sha256": "50471458df933ff1702f3e45529c340582fd190131af8ccee3328a14c31a0a78"
+    },
+    {
+      "path": "phases/19-du-an-tong-ket/bai-482.md",
+      "bytes": 1906,
+      "sha256": "4db6937e604f80bff86a8bec39522964b48c37b5daf6e8b975f17a734f49b7a4"
+    },
+    {
+      "path": "phases/19-du-an-tong-ket/bai-483.md",
+      "bytes": 1906,
+      "sha256": "6d8fff17cd35be5fd6a542924c268f9f7825effe2dcd728aa4cdc91e59ec3ff2"
+    },
+    {
+      "path": "phases/19-du-an-tong-ket/bai-484.md",
+      "bytes": 1906,
+      "sha256": "8a281abf99cabaeff48ba93ab412377e8e19ce654ae8fcf0a40c19625affe90d"
+    },
+    {
+      "path": "phases/19-du-an-tong-ket/bai-485.md",
+      "bytes": 1906,
+      "sha256": "575e29da313497bc8ccd05d356b505d5b2a1974b879ca93b25d9bb9755781e5c"
+    },
+    {
+      "path": "phases/19-du-an-tong-ket/bai-486.md",
+      "bytes": 1906,
+      "sha256": "be8ce252e438ec243964f3e5d2c4034ddaf1260c0035b45123894e54d9f7546f"
+    },
+    {
+      "path": "phases/19-du-an-tong-ket/bai-487.md",
+      "bytes": 1906,
+      "sha256": "e526fc4e9a9bd068af227ac04d58148d37f18717ceff86275ee41d704b57dfc9"
+    },
+    {
+      "path": "phases/19-du-an-tong-ket/bai-488.md",
+      "bytes": 1906,
+      "sha256": "f0aaa6b57ca420f9b6d58dd230f5c5563b84fcaaa7922390bfefcb3bba26d22c"
+    },
+    {
+      "path": "phases/19-du-an-tong-ket/bai-489.md",
+      "bytes": 1906,
+      "sha256": "87252de06559ef467a22812f6c8e67e5538089d5d1487a5e17105aa163688df0"
+    },
+    {
+      "path": "phases/19-du-an-tong-ket/bai-490.md",
+      "bytes": 1906,
+      "sha256": "dd2ce99227a7588f0cecec8865997d420ba92731cb9985922afea2c959c3cc18"
+    },
+    {
+      "path": "phases/19-du-an-tong-ket/bai-491.md",
+      "bytes": 1906,
+      "sha256": "a5e192c710ffb211c4a645f8070de065c55b42ce1ef3b671efe741a90489239f"
+    },
+    {
+      "path": "phases/19-du-an-tong-ket/bai-492.md",
+      "bytes": 1906,
+      "sha256": "0918980a4c666a0c0ea6fe41438db25199e180716cbfbdec3aa63c66dafabb08"
+    },
+    {
+      "path": "phases/19-du-an-tong-ket/bai-493.md",
+      "bytes": 1906,
+      "sha256": "48d3ee5bf079c62a8a149286540c87a8675aeeea015a989d3160120be38abbc3"
+    },
+    {
+      "path": "phases/19-du-an-tong-ket/bai-494.md",
+      "bytes": 1906,
+      "sha256": "d492387338c43dce8f0ecbed04070fbb3d05d37b4938cf5e49fa7b33356b1659"
+    },
+    {
+      "path": "phases/19-du-an-tong-ket/bai-495.md",
+      "bytes": 1906,
+      "sha256": "1862c2fdd928c2aa0edabb1955250ebc2c77145c3d929257791c898aa3c50454"
+    },
+    {
+      "path": "phases/19-du-an-tong-ket/bai-496.md",
+      "bytes": 1906,
+      "sha256": "0c6d633883c6a83fa6740765937250951c9daf9016df5fbb5dc724775ae19e07"
+    },
+    {
+      "path": "phases/19-du-an-tong-ket/bai-497.md",
+      "bytes": 1906,
+      "sha256": "02fe17c4f902eebbabffecd088d3605b788c1d4b3b8463143308ca21ca9980dd"
+    },
+    {
+      "path": "phases/19-du-an-tong-ket/bai-498.md",
+      "bytes": 1906,
+      "sha256": "fc7e1183b8d4386856aadbcc0b73f1cf82e7e0ab1b3c45bb74b0c71be4761088"
+    },
+    {
+      "path": "phases/19-du-an-tong-ket/bai-499.md",
+      "bytes": 1906,
+      "sha256": "b9f3d525f0057fdfe1e0231250d60eacc5089da4aaac65f38b180c287eee86ca"
+    },
+    {
+      "path": "phases/19-du-an-tong-ket/bai-500.md",
+      "bytes": 1906,
+      "sha256": "47a86b297f8fe2b9a01c7ce33f641692bf443b68a3f593f5a2f73f1c3c463a2f"
+    },
+    {
+      "path": "phases/19-du-an-tong-ket/bai-501.md",
+      "bytes": 1906,
+      "sha256": "5f8db43668a9ff36f89c57614497b58efe288ab800e8f79abc0a5ebdaa5a28eb"
+    },
+    {
+      "path": "phases/19-du-an-tong-ket/bai-502.md",
+      "bytes": 1906,
+      "sha256": "010eedd3f6e17c0a8dfdf761d267c46708c42d349eb69acda173b79f7301523a"
+    },
+    {
+      "path": "phases/19-du-an-tong-ket/bai-503.md",
+      "bytes": 1906,
+      "sha256": "bec62b7746ba2c8d5dbe5bc90b5c50987769c96a5a5b9fffc684563aec1b4688"
+    },
+    {
+      "path": "phases/19-du-an-tong-ket/bai-504.md",
+      "bytes": 1906,
+      "sha256": "df4db5fa546f45a83876526005ee054464dc40d81f6c2db75d3bd5c473992987"
+    },
+    {
+      "path": "phases/19-du-an-tong-ket/bai-505.md",
+      "bytes": 1906,
+      "sha256": "f21feb0bcd91b77e60ef91aeb6036b3f558ad27f34c4f69511ec328d691522f2"
+    },
+    {
+      "path": "phases/19-du-an-tong-ket/bai-506.md",
+      "bytes": 1906,
+      "sha256": "6e2f83357bbcb5ce7e035cb4d1a5fe7d0a9f7d520c04d3a38130419296e0e264"
+    },
+    {
+      "path": "phases/19-du-an-tong-ket/bai-507.md",
+      "bytes": 1906,
+      "sha256": "94658c09a03fe50ec637ebe0022a122213d6c55a858a82a1fa948d9938f9c0d0"
+    },
+    {
+      "path": "phases/19-du-an-tong-ket/bai-508.md",
+      "bytes": 1906,
+      "sha256": "f249f44c4110d16b532455fe2656654d87e799b6fd809d929f4a166ca5d10f0b"
+    },
+    {
+      "path": "phases/19-du-an-tong-ket/bai-509.md",
+      "bytes": 1906,
+      "sha256": "b231e05745db6c5642bb735c82904d3e3e500b52ff93d7ce0da9d3727f14faf9"
+    },
+    {
+      "path": "phases/19-du-an-tong-ket/bai-510.md",
+      "bytes": 1906,
+      "sha256": "b138480005c9c3c4bdecc4ce44805130bb28732b80667d8b75ab1e2df03c2fdb"
+    },
+    {
+      "path": "phases/19-du-an-tong-ket/bai-511.md",
+      "bytes": 1906,
+      "sha256": "89a68660e0785a1fff5ee3465685fcb12d0d285a69ff33cad2639eed343c9ef6"
+    },
+    {
+      "path": "phases/19-du-an-tong-ket/bai-512.md",
+      "bytes": 1906,
+      "sha256": "3d727ff1bf98f267dfac23e75f4cdf3b85eabc8043b0c33b24bbaf1732bf1efd"
+    },
+    {
+      "path": "phases/19-du-an-tong-ket/bai-513.md",
+      "bytes": 1906,
+      "sha256": "9330c0f9df9e65c391a627b0bac5353b247b71ddccf6f400a6815278729a26c5"
+    },
+    {
+      "path": "phases/19-du-an-tong-ket/bai-514.md",
+      "bytes": 1906,
+      "sha256": "acf774e70452e702c25d9a3d2f00a7d3d5e58b93e108af55cc2836cceedf6ba2"
+    },
+    {
+      "path": "phases/19-du-an-tong-ket/bai-515.md",
+      "bytes": 1906,
+      "sha256": "4b9b4a24a9adb447f07354716c53c472c997f082eba82b274253019b610d7ab0"
+    },
+    {
+      "path": "phases/19-du-an-tong-ket/bai-516.md",
+      "bytes": 1906,
+      "sha256": "03ba2d28538ea217afbbbe0dbbbac2f7d4f60929c6c0cc6f08dc4dc4394bfdfc"
+    },
+    {
+      "path": "phases/19-du-an-tong-ket/bai-517.md",
+      "bytes": 1906,
+      "sha256": "4f5adadcb144a142d7fac34806a983e3bb52b99b462a52f70ceafbc66c89cbf3"
+    },
+    {
+      "path": "phases/19-du-an-tong-ket/bai-518.md",
+      "bytes": 1906,
+      "sha256": "aa06322fa6a483ade10702d5a066900bb7257989a958ebdc32c0388458cce548"
+    },
+    {
+      "path": "phases/19-du-an-tong-ket/bai-519.md",
+      "bytes": 1906,
+      "sha256": "aa7f892f0b996c84845916f86fe508583da7ba4f2901d8f160bbd86269517022"
+    },
+    {
+      "path": "phases/19-du-an-tong-ket/bai-520.md",
+      "bytes": 1906,
+      "sha256": "723bfeffe3ce1d4ca2ad36afbaba65aa28bcac8e3fdcaa3c0715a580c7d741bf"
+    },
+    {
+      "path": "phases/19-du-an-tong-ket/bai-521.md",
+      "bytes": 1906,
+      "sha256": "6ecaaf90654577ccdc5dafc111966a8194ef502e568c9b361cb910c0e544d722"
+    },
+    {
+      "path": "phases/19-du-an-tong-ket/bai-522.md",
+      "bytes": 1906,
+      "sha256": "f2f3409a530d51a4c4e0c6a10ba1b0b5eb100bc82bfdd4973fb95d6bef0ff14e"
+    },
+    {
+      "path": "phases/19-du-an-tong-ket/bai-523.md",
+      "bytes": 1906,
+      "sha256": "8a6223a9d7a8e903f68f7865d9746cd1066504787c89e72174fab4fe6bed7d0f"
+    },
+    {
+      "path": "scripts/kiem-tra-kho.py",
+      "bytes": 513,
+      "sha256": "59a0a9720243e4f7e8d0a8ea880ab73460cd9bb19ebf1cf3bc9fea628f144c38"
+    }
+  ]
+}
